@@ -3,5 +3,5 @@ utilities which let you store (as in permanently) the location information
 published by your devices.
 
 The utility which does this is called
-[m2s](https://github.com/binarybucks/mqttitude/tree/master/contrib/m2s).
+[m2s](https://github.com/owntracks/backend/tree/master/m2s).
 
