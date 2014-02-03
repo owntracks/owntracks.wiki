@@ -1,0 +1,74 @@
+Location data is obtained by your smartphone and published to the [[MQTT broker|MQTTbroker]] as follows:
+
+### Android
+
+The way it currently works is by specifying an interval in which you want to receive updates (the one you configure in the settings). You only receive updates if this amount of time has passed and you moved more than 500m (when the app is in the background. The movement restriction is set to 50m or so when in the foreground).
+
+Say I set an interval of 10min and I don't move; will I get a PUBlish? No. 
+If you move more than 500 meters in 5 minutes you'll get a PUB after 10 minutes. You won't get a PUB after 5 minutes though.
+
+Additional restrictions apply regarding the update intervall. When switching into the background or foreground, a new location request is setup with a different granularity and energy requirement. As a result, a new location is received immedeately by the app. 
+
+Thus, when the app goes into the background, a new location is received. Most likely, this will not result in a publish as the last publish was not longer ago than 10 minutes. Say the last update was exactly 9 minutes ago when the background mode is enabled. In this case no publish will be sent. However, the next location will probably only be received after the specified 10 minutes. At this point, the time of the last publish is longer than 10 minutes ago. So in this worst case, around 20 will pass before a location will be sent. 
+
+If you switch on the app after one minute in the background (11 minutes after the last publish), a new report will be sent immediately as soon as a new location is available. 
+
+
+### iOS 
+
+The iOS app offers 3 modes of location publication:
+
+* _Manual_ mode
+* _Significant location change_ mode
+* _Move_ mode
+
+In addition to this, there's also an independent mode we call _Region
+Monitoring_ (a.k.a. Geo Fence).
+
+#### MOVE mode 
+
+In MOVE mode, the app monitors location permanently and publishes a new
+location as soon as the device moves `x` meters or after `t` seconds, whatever
+happens first. `x` and `t` can be adjusted by the user in the systems settings for
+MQTTitude. The defaults are 100m and 300 seconds (5 minutes). 
+
+The payoff is higher battery usage as high as in navigation or tracker app.
+So it is recommend to use MOVE mode while charging or during moves only - hence the name.
+
+#### SIGNIFICANT LOCATION CHANGE mode
+
+iOS defines a SIGNIFICANT LOCATION CHANGE as travelling a distance of at least
+500 meters in 5 minutes.  This mode allows the app to run in background and
+minimize the power consumption.
+
+This standard tracking mode reports significant location changes only (>500m
+and at most once every 5 minutes).  This is defined by Apple and is optimal
+with respect to battery usage.
+
+Examples:
+
+* if you don't move, no new location is published - even if you don't move for hours
+* if you move at least 500 meters, a new location will be published after 5 minutes
+* if you move 10 kilometers in 5 minutes, only one location will be published
+
+
+#### MANUAL mode
+
+The app doesn't monitor location changes in MANUAL mode while in background.
+The user has to press the location button to publish the current location.
+
+#### REGION monitoring
+
+The app user may mark a previously manually published location as a region and
+specify a monitoring radius in meters. The app will publish the location
+additionally everytime the device leaves or enters one of the regions, and the
+published data contains an indication of whether the device is entering or
+leaving the region.
+
+Region monitoring is not related to one of the location publication modes and
+works independently. It is switched on when a region is setup with description
+and radius. To switch region monitoring off, all regions have to be deleted or
+unmarked (by setting radius to 0).
+
+Regions are shown on the map display in transparent blue or red circles. Red
+indicates the device is is within the region.
