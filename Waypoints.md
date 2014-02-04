@@ -1,6 +1,6 @@
-The _base topic_ for publishes from the devices (MQTTitude apps) is what you configure it
+The _base topic_ for publishes from the devices (OwnTracks apps) is what you configure it
 to be in the app's preferences/settings. For argument's sake we'll use
-`mqttitude/<user>/<device>` as our example.
+`owntracks/<user>/<device>` as our example.
 
 This base topic is used for publishes of type `location` (see [[JSON|JSON]]).
 All messages published to this base topic are retained if you have configured
@@ -16,7 +16,7 @@ contain the elements:
 
 If you set up a shared waypoint, the app publishes that waypoint (without the retain flag,
 irrespective of your general preference) to the base topic with `/waypoint`
-tacked onto the topic (e.g. `mqttitude/<user>/<device>/waypoint`) with the
+tacked onto the topic (e.g. `owntracks/<user>/<device>/waypoint`) with the
 payload for `_type=waypoint` as specified in the [[JSON page|JSON]]. For waypoints with disabled sharing, no waypoint message is published. These can be used to note down locations privately. 
 
 For example, If Jane configures a waypoint on her iPhone
@@ -48,10 +48,10 @@ identifier of the waypoint even if it is later modified on the device. For waypo
 ![](https://raw.github.com/wiki/owntracks/owntracks/assets/waypoints/b-waypoint-config-android.png)
 
 Subscribers to the broker (our apps and any other program) can avoid getting
-waypoints by subscribing to, say, `mqttitude/+/+`; also broker ACLs can
-prohibit access to `mqttitude/+/+/waypoint` for particular users if so desired.
+waypoints by subscribing to, say, `owntracks/+/+`; also broker ACLs can
+prohibit access to `owntracks/+/+/waypoint` for particular users if so desired.
 Conversely, all messages published by the apps (`location` and `waypoint`) are
-available with a subscription to `mqttitude/#`.
+available with a subscription to `owntracks/#`.
 
-The MQTTitude apps may keep track of waypoints, e.g. for displaying to users. 
+The OwnTracks apps may keep track of waypoints, e.g. for displaying to users. 
 

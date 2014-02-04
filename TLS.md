@@ -1,6 +1,6 @@
 You want data between your mobile device (a.k.a. smartphone) and the MQTT broker you use to be secured from eavesdropping. This is accomplished using _TLS_ (the artist formerly known as _SSL_). When you configure your broker you will generate what is called a CA certificate which is basically a large amount of bits. (See below for the nitty gritty.)
 
-Configuring TLS ([Transport Layer Security](http://en.wikipedia.org/wiki/Transport_Layer_Security)) for MQTTitude involves doing three things:
+Configuring TLS ([Transport Layer Security](http://en.wikipedia.org/wiki/Transport_Layer_Security)) for OwnTracks involves doing three things:
 
 * Obtain a TLS certificate/key pair (see below on how to do this) if you don't yet have one
 * Configure TLS on the MQTT broker
@@ -24,14 +24,14 @@ keyfile .............
 
 (see also: [mosquitto-tls][mtls].)
 
-* `8883` is the standard MQTT port for TLS connections. Change it if you need to, but make sure your MQTTitude app is configured to use the same port.
-* `tls_version` specifies TLSv1 which is currently a requirement for the MQTTitude apps, as their APIs support that TLS version.
+* `8883` is the standard MQTT port for TLS connections. Change it if you need to, but make sure your OwnTracks app is configured to use the same port.
+* `tls_version` specifies TLSv1 which is currently a requirement for the OwnTracks apps, as their APIs support that TLS version.
 * `cafile` is the path to the certificate authority file
 * `certfile` points to your server's certificate in PEM format
 * `keyfile` points to your server's secret key file (which you *never* divulge!)
 
 
-### Configure the MQTTitude app to use TLS
+### Configure the OwnTracks app to use TLS
 
 We show you here how to set up your iOS or Android device with that kind of certificate.
 
@@ -41,7 +41,7 @@ In our example, the CA certificate is called `MQTTitude-ca.crt`.
 
 ## Android
 
-Note that by following these instructions on Android you'll be prompted to set a device PIN or pattern to protect the device. If you already have that, just carry on. If you absolutely don't want to do that, you should download the certificate into, say, the Downloads folder, and configure it manually in MQTTitude (see below).
+Note that by following these instructions on Android you'll be prompted to set a device PIN or pattern to protect the device. If you already have that, just carry on. If you absolutely don't want to do that, you should download the certificate into, say, the Downloads folder, and configure it manually in OwnTracks (see below).
 
 So, here's your e-mail message with said attachment.
 
@@ -83,7 +83,7 @@ You're done, and if you no longer require the certificate file just delete the e
 
 From the, say, e-mail you got with the certificate, click "save" on the attached `.crt` file which is stored on your device's `Download` folder.
 
-In MQTTitude's settings, select `TLS (Custom Certificate)`
+In OwnTracks's settings, select `TLS (Custom Certificate)`
 
 ![Android custom](https://raw.github.com/wiki/owntracks/owntracks/assets/tls/android-custom-01.png)
 

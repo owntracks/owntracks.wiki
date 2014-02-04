@@ -3,8 +3,8 @@ data to specific _topics_ and they can subscribe to one or more _topics_ to rece
 messages. A _topic_ is like an "address" for a particular message. For example,
 a topic for a device that publishes a temperature reading of your living room
 may be `temperature/indoors/living`, whereas a device which publishes weather
-data could do so to `weather/germany/frankfurt`. In the particular case of MQTTitude, we
-use a topic branch called `mqttitude/username/device`, but you can override that
+data could do so to `weather/germany/frankfurt`. In the particular case of OwnTracks, we
+use a topic branch called `owntracks/username/device`, but you can override that
 name if you prefer to. The reason we've chosen that structure is to accomodate
 friends and family on a single broker, taking into consideration that a particular
 user might have more than one device.
@@ -17,7 +17,7 @@ be **warned**: these brokers are _public_; in other words
 * Everybody can (if they guess the topic you're publishing on) read your current location.
 * People can publish to the topic branch you're using (they're no ACLs on public brokers)
 
-Be that as it may, this can be useful to test MQTTitude before going to the 
+Be that as it may, this can be useful to test OwnTracks before going to the 
 trouble of setting up your own private broker.
 
 We've had very good experience using `test.mosquitto.org` on port `1883`, and you
@@ -36,10 +36,10 @@ Once you've chosen an MQTT broker, make sure you feel comfortable with the
 utilities it provides to subscribe and publish to topics. We recommend the
 [Mosquitto] utilities for doing so.
 
-For example, to subscribe to all topics prefixed by `mqttitude` on your broker:
+For example, to subscribe to all topics prefixed by `owntracks` on your broker:
 
 ```
-mosquitto_sub -h hostname -p 1883 -v -t 'mqttitude/#'
+mosquitto_sub -h hostname -p 1883 -v -t 'owntracks/#'
 ```
 
 (Note that the hash symbol has to be quoted in the shell which is why we've put
@@ -48,7 +48,7 @@ the whole topic branch in single quotes.)
 In another screen you could publish a test message:
 
 ```
-mosquitto_pub -h hostname -p 1883 -t 'mqttitude/test' -m 'hello world'
+mosquitto_pub -h hostname -p 1883 -t 'owntracks/test' -m 'hello world'
 ```
 
 and in the first screen you'd see the topic name followed by a space and the message

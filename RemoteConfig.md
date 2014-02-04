@@ -1,11 +1,11 @@
 
 Getting bored and frustrated by telling other people how to edit settings on their iPhone to connect to your server?
 
-Here's what you can do with MQTTitude for [[iOS]]:
+Here's what you can do with OwnTracks for [[iOS]]:
 
-* Create a configuration file in JSON with a `.mqtc` suffix (for MQTTitude Configuration).
+* Create a configuration file in JSON with a `.mqtc` suffix (for OwnTracks Configuration).
 * Send the file to the device via email, http, dropbox, ... you name it.
-* Open the file on the device with MQTTitude
+* Open the file on the device with OwnTracks
 
 Here is a sample configuration file which follows the settings as explained
 above. Boolean values are represented as `0` (false) or `1` (true).  The `_type`
@@ -17,8 +17,8 @@ defaults if not specified.
     "_type": "configuration",
     "deviceid": "phone",
     "clientid": "jane-phone",
-    "subscription": "mqttitude/#",
-    "topic": "mqttitude/jane/phone",
+    "subscription": "owntracks/#",
+    "topic": "owntracks/jane/phone",
     "host": "broker.my.net",
     "user": "jane",
     "pass": "secr3t",

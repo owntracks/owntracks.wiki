@@ -30,7 +30,7 @@ Monitoring_ (a.k.a. Geo Fence).
 In MOVE mode, the app monitors location permanently and publishes a new
 location as soon as the device moves `x` meters or after `t` seconds, whatever
 happens first. `x` and `t` can be adjusted by the user in the systems settings for
-MQTTitude. The defaults are 100m and 300 seconds (5 minutes). 
+OwnTracks. The defaults are 100m and 300 seconds (5 minutes). 
 
 The payoff is higher battery usage as high as in navigation or tracker app.
 So it is recommend to use MOVE mode while charging or during moves only - hence the name.

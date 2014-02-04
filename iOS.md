@@ -1,11 +1,11 @@
 After [downloading and installing the iPhone
 app](https://itunes.apple.com/en/app/mqttitude/id692424691?mt=8), resist the
 temptation to launch it. Instead, go to your device's _Settings_, and locate
-_MQTTitude_.  Click on that.
+_OwnTracks.  Click on that.
 
 ![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-02.jpg)
 
-You're now in the settings panel for MQTTitude, and there are some things
+You're now in the settings panel for OwnTracks, and there are some things
 you have to change. (See [[general settings|Settings]] for additional information.)
 
 ![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-03.jpg)
@@ -19,7 +19,7 @@ For example, I've set the following:
 
 ![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-04.jpg)
 
-Now launch MQTTitude.
+Now launch OwnTracks.
 
 ![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-09.jpg)
 
@@ -38,7 +38,7 @@ broker|MQTTbroker]] is attempted.
 
 Verify the _Effective Settings_ by a click on _Status_. This shows you the URL
 the app is using, and importantly, the _DeviceID_ and _Topic_ it's using. By
-default the _base topic_  is constructed from the constant `mqttitude`, your _userid_,
+default the _base topic_  is constructed from the constant `owntracks`, your _userid_,
 and  your _deviceid_.
 
 ![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-05.jpg)
@@ -114,7 +114,7 @@ a private note ("Parked Car here").
 
 ### Remote configuration
 
-You can help your friends customize their copy of MQTTitude with [[remote configuration|RemoteConfig]].
+You can help your friends customize their copy of OwnTracks with [[remote configuration|RemoteConfig]].
 
 ### Map Display
 
@@ -170,7 +170,7 @@ transmission of messages.
 ### Friends
 
 The [[Friends]] feature shows self and all Friends published by the server,
-their picture or MQTTitude default icon, and their last location.  Tapping on
+their picture or OwnTracks default icon, and their last location.  Tapping on
 the entry switches back to map centered on friend's last location.
 
 Tapping on the disclosure indicator (little right-arrow) lists all received locations of the friend.
@@ -190,11 +190,11 @@ No geo-coding is done automatically in the background to limit mobile data usage
 
 ### Friendly faces
 
-If your iOS addressbook has an entry for, say, Jane Jolie, and Jane has an image associated with her addressbook entry, MQTTitude will show Jane's image on the map and on the [[Friends]] list, as soon as a location update for Jane is seen by the app.
+If your iOS addressbook has an entry for, say, Jane Jolie, and Jane has an image associated with her addressbook entry, OwnTracks will show Jane's image on the map and on the [[Friends]] list, as soon as a location update for Jane is seen by the app.
 
 In order to associate an MQTT topic with our friend (Jane, in this case), edit your addressbook entry on iOS for Jane and do either of the following:
 
-* Create a new relashionship (like 'Spouse') called `MQTTitude` (case insensitive), and add your friend's topic name to that (e.g. `mqttitude/jane/loc`)
+* Create a new relashionship (like 'Spouse') called `OwnTracks` (case insensitive), and add your friend's topic name to that (e.g. `owntracks/jane/loc`)
 
 The addressbook API might need a while to be refreshed, but you may be able to speed that up by swiping the Friends list downward until the activity indicator appears, then let go).
 
