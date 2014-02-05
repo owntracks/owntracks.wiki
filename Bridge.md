@@ -49,6 +49,18 @@ this configuration, but this is something you can use to get started with.
 
 When your device publishes location data to your broker, it will publish the single topic `owntracks/john/iphone` to Jane's broker. Conversely, as your broker is now subscribed to Jane's at `owntracks/jane/nexus7`, it will receive Jane's location data and re-publish that to your connected device.
 
+### Migration 
+
+Let's assume for the moment that you're running a broker with a number of connected OwnTracks clients, some of which are still publishing to the "old" topic branch at `mqttitude/', but you want to "assimilate" these clients into your environment without having to force them to rename the topic to which they publish. You can easily do that in Mosquitto, by adding the following line to your bridge configuration:
+
+```
+topic # in 2 owntracks/ mqttitude/
+```
+
+What this does is: your bridge subscribes to the _remote_ topic `mqttitude/#` and all received messages will be republished at `owntracks/` on _your_ broker (note the `in` direction). 
+
+Neat, eh? 
+
 Consult the manual page for
 [mosquitto.conf](http://mosquitto.org/man/mosquitto-conf-5.html) for more
 details.
