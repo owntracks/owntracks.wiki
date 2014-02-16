@@ -46,3 +46,6 @@ You can zoom in and out of the map, and see [[your friends|Friends]] with their 
 ### Beta
 
 To receive beta versions and help us with testing new features of the app, you have to join our [Google+ Community](https://plus.google.com/u/0/communities/102489112826520993343). Afterwards you can register as a  [beta tester](https://play.google.com/apps/testing/st.alr.mqttitude). After a short time, you will receive the current beta version as a regular update via the Google Play Store. If, for some reason you cannot/do not want to our Google+ community, you can grab the APK by selecting the latest Android tag of our repository from [https://github.com/binarybucks/mqttitude/tags](https://github.com/binarybucks/mqttitude/tags) and installing the APK from the apps/android/apk/mqttitude.apk. 
+
+### Keepalive 
+Due to limitations of the Java MQTT library the Android app cannot send native ping messages. As a workaround a one byte long normal message is published to ```$SYS/keepalive``` periodically to keep the connection alive. It is important to ensure that this topic is writable by all Android devices.
