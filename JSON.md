@@ -32,7 +32,7 @@ This location object describes the location of the device that published it.
 * `acc` is accuracy of the reported location in meters without unit. 
 * `batt` is the device's battery level in percent
 * `desc` is the description of a [[waypoint|Waypoints]] 
-* `event` is either `enter` or `leave` and tells if the app is entering or leaving geofence 
+* `event` is one of `"enter"` or `"leave"` and tells if the app is entering or leaving a geofence 
 * `rad` is the radius in meters around around the geo-fence when entering/leaving a geofence
 
 ## `_type=lwt`
