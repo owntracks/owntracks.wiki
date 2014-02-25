@@ -1,9 +1,8 @@
-
 Getting bored and frustrated by telling other people how to edit settings on their iPhone to connect to your server?
 
 Here's what you can do with OwnTracks for [[iOS]]:
 
-* Create a configuration file in JSON with a `.mqtc` suffix (for OwnTracks Configuration).
+* Create a configuration file in JSON with an `.otrc` suffix (for OwnTracks Configuration). (The legacy `.mqtc` suffix is also supported.)
 * Send the file to the device via email, http, dropbox, ... you name it.
 * Open the file on the device with OwnTracks
 
