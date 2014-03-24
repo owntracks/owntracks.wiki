@@ -35,7 +35,7 @@ This location object describes the location of the device that published it.
 * `event` is one of `"enter"` or `"leave"` and tells if the app is entering or leaving a geofence 
 * `rad` is the radius in meters around around the geo-fence when entering/leaving a geofence
 
-## `_type=lwt`
+### `_type=lwt`
 
 A _last will and testament_ is published automatically by the MQTT broker when it looses contact with the app. This typically looks like this:
 
@@ -76,4 +76,49 @@ Waypoints denote a specific geographical location that you want to keep track of
 ```
 
 Note that the timestamp (`tst`) is the timestamp of waypoint _creation_ even if it was subsequently modified by the user. (See [[waypoints|Waypoints]].)
+
+### `_type=configuration`
+This section is under construction and subject to change
+```json
+{
+    "_type": "configuration",
+    "deviceid": "phone",
+    "clientid": "jane-phone",
+    "subTopic": "owntracks/#",
+    "pubTopicBase": "owntracks/jane/phone",
+    "host": "broker.my.net",
+    "username": "jane",
+    "password": "secr3t",
+    "will": "lwt",
+    "willTopic": "",
+    "subQos": "1",
+    "pubQos": "2",
+    "port": "8883",
+    "keepalive": "60",
+    "willQos": "1",
+    "pubRetain": "1",
+    "tls": "1",
+    "tlsCrtPath" : "/foo/bar",
+    "auth": "1",
+    "cleanSession": "0",
+    "willRetain": "0",
+    "locatorDisplacement": "200",
+    "locatorInterval": "180",
+    "monitoring": "1", // iOS only
+    "connectionAdvancedMode" : "0",
+    "pubIncludeBattery" : "0",
+    "sub" : "0", // subscription enabled for contacts
+    "pub" : "0" // auto publish
+    "updateAdressBook" : "0",
+    "notification" : "0", // Show notiications
+    "notificationLocation" : "0", // Show last reported location in notification
+    "notificationGeocoder" : "0", // Resolve location in notification to adress
+    "notificationTickerOnPublish" : "0", // Show a ticker on successfull publishes
+    "notificationTickerOnGeofenceTransition" : "0", // Show a ticker when the devices enters or leaves a geofence
+    "waypoints" : [
+                    { "_type" : "waypoint", "lat": "nn.nnn", "lon": "nn.nnn", "rad": "nnn", "shared": "1", "desc" : "blabla", "transition": "1"}, // transitions: 1 = enter, 2 = leave, 3 = enter & leave
+                    { "_type" : "waypoint", "lat": "nn.nnn", "lon": "nn.nnn", "rad": "nnn", "shared": "0", "desc" : "blabla", "transition": "2"}
+                  ]
+}
+
 
