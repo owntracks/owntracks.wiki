@@ -89,7 +89,7 @@ This section is under construction and subject to change
     "host": "broker.my.net",
     "username": "jane",                        "comment": "was 'user' in IOS pre 6.2",
     "password": "secr3t",                      "comment": "was 'pass' in IOS pre 6.2",
-                                               "comment": "will defined in '_type=lwt'".
+                                               "comment": "will defined in '_type=lwt'",
     "willTopic": "",                           "comment": "was 'willtopic' in IOS pre 6.2",
     "subQos": "1",                             "comment": "was 'subscriptionqos' in IOS pre 6.2",
     "pubQos": "2",                             "comment": "was 'qos' in IOS pre 6.2",
