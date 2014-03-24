@@ -110,7 +110,7 @@ This section is under construction and subject to change
     "pubIncludeBattery" : "0",                 "comment": "Android only, in IOS alway on",
     "sub" : "0",                               "comment": "Android only, subscription enabled for contacts, in IOS always subscribed",
     "pub" : "0",                               "comment": "Android only, auto publish, in IOS controlled by 'monitoring'",
-    "updateAdressBook" : "0",                  "comment": "was 'ab' in IOS pre 6.2",
+    "updateAddressBook" : "0",                 "comment": "was 'ab' in IOS pre 6.2",
     "notification" : "0",                      "comment": "Android only, show notifications",
     "notificationLocation" : "0",              "comment": "Android only, show last reported location in notification, off in IOS",
     "notificationGeocoder" : "0",              "comment": "Android only, resolve location in notification to address, in IOS only resolved when in show details",
