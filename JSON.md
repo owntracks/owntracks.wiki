@@ -105,7 +105,7 @@ This section is under construction and subject to change
     "locatorDisplacement": "200",              "comment": "was 'mindist' in IOS pre 6.2",
     "locatorInterval": "180",                  "comment": "was 'mintime' in IOS pre 6.2",
     "monitoring": "1",                         "comment": "IOS only",
-    "positions": "50",                         "comment": "IOS only, number of positions to keep and display"
+    "positions": "50",                         "comment": "IOS only, number of positions to keep and display",
     "connectionAdvancedMode" : "0",            "comment": "Android only",
     "pubIncludeBattery" : "0",                 "comment": "Android only, in IOS alway on",
     "sub" : "0",                               "comment": "Android only, subscription enabled for contacts, in IOS always subscribed",
