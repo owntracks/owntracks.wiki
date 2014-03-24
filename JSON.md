@@ -84,41 +84,63 @@ This section is under construction and subject to change
     "_type": "configuration",
     "deviceid": "phone",
     "clientid": "jane-phone",
-    "subTopic": "owntracks/#",
-    "pubTopicBase": "owntracks/jane/phone",
+    "subTopic": "owntracks/#",                 "comment": "was 'subscription' in IOS pre 6.2",
+    "pubTopicBase": "owntracks/jane/phone",    "comment": "was 'topic' in IOS pre 6.2",
     "host": "broker.my.net",
-    "username": "jane",
-    "password": "secr3t",
-    "will": "lwt",
-    "willTopic": "",
-    "subQos": "1",
-    "pubQos": "2",
+    "username": "jane",                        "comment": "was 'user' in IOS pre 6.2",
+    "password": "secr3t",                      "comment": "was 'pass' in IOS pre 6.2",
+                                               "comment": "will defined in '_type=lwt'".
+    "willTopic": "",                           "comment": "was 'willtopic' in IOS pre 6.2",
+    "subQos": "1",                             "comment": "was 'subscriptionqos' in IOS pre 6.2",
+    "pubQos": "2",                             "comment": "was 'qos' in IOS pre 6.2",
     "port": "8883",
     "keepalive": "60",
-    "willQos": "1",
-    "pubRetain": "1",
+    "willQos": "1",                            "comment": "was 'willqos' in IOS pre 6.2",
+    "pubRetain": "1",                          "comment": "was 'retain' in IOS pre 6.2",
     "tls": "1",
-    "tlsCrtPath" : "/foo/bar",
+    "tlsCrtPath" : "/foo/bar",                 "comment": "not in IOS",
     "auth": "1",
-    "cleanSession": "0",
-    "willRetain": "0",
-    "locatorDisplacement": "200",
-    "locatorInterval": "180",
-    "monitoring": "1", // iOS only
-    "connectionAdvancedMode" : "0",
-    "pubIncludeBattery" : "0",
-    "sub" : "0", // subscription enabled for contacts
-    "pub" : "0" // auto publish
-    "updateAdressBook" : "0",
-    "notification" : "0", // Show notiications
-    "notificationLocation" : "0", // Show last reported location in notification
-    "notificationGeocoder" : "0", // Resolve location in notification to adress
-    "notificationTickerOnPublish" : "0", // Show a ticker on successfull publishes
-    "notificationTickerOnGeofenceTransition" : "0", // Show a ticker when the devices enters or leaves a geofence
+    "cleanSession": "0",                       "comment": "was 'clean' in IOS pre 6.2",
+    "willRetain": "0",                         "comment": "was 'willretain' in IOS pre 6.2",
+    "locatorDisplacement": "200",              "comment": "was 'mindist' in IOS pre 6.2",
+    "locatorInterval": "180",                  "comment": "was 'mintime' in IOS pre 6.2",
+    "monitoring": "1",                         "comment": "IOS only",
+    "positions": "50",                         "comment": "IOS only, number of positions to keep and display"
+    "connectionAdvancedMode" : "0",            "comment": "Android only",
+    "pubIncludeBattery" : "0",                 "comment": "Android only, in IOS alway on",
+    "sub" : "0",                               "comment": "Android only, subscription enabled for contacts, in IOS always subscribed",
+    "pub" : "0",                               "comment": "Android only, auto publish, in IOS controlled by 'monitoring'",
+    "updateAdressBook" : "0",                  "comment": "was 'ab' in IOS pre 6.2",
+    "notification" : "0",                      "comment": "Android only, show notifications",
+    "notificationLocation" : "0",              "comment": "Android only, show last reported location in notification, off in IOS",
+    "notificationGeocoder" : "0",              "comment": "Android only, resolve location in notification to address, in IOS only resolved when in show details",
+    "notificationTickerOnPublish" : "0",       "comment": "Android only, show a ticker on successful publishes, always off in IOS", 
+    "notificationTickerOnGeofenceTransition" : "0", "comment": "Android only, show a ticker when the devices enters or leaves a geofence, always on in IOS"
+}
+```
+
+### `_type=waypoints`
+```json
+{
+    "_type": "waypoints",
     "waypoints" : [
-                    { "_type" : "waypoint", "lat": "nn.nnn", "lon": "nn.nnn", "rad": "nnn", "shared": "1", "desc" : "blabla", "transition": "1"}, // transitions: 1 = enter, 2 = leave, 3 = enter & leave
-                    { "_type" : "waypoint", "lat": "nn.nnn", "lon": "nn.nnn", "rad": "nnn", "shared": "0", "desc" : "blabla", "transition": "2"}
+                    { "_type" : "waypoint",
+                      "lat": "nn.nnn",
+                      "lon": "nn.nnn",
+                      "rad": "nnn",
+                      "shared": "1",                "comment": "Android only, in IOS always shared",
+                      "desc" : "blabla",
+                      "transition": "1",            "comment": "Android only, transitions: 1 = enter, 2 = leave, 3 = enter & leave, in IOS always enter & leave"
+                    }, 
+                    { "_type" : "waypoint",
+                      "lat": "nn.nnn",
+                      "lon": "nn.nnn",
+                      "rad": "nnn",
+                      "shared": "0",
+                      "desc" : "blabla",
+                      "transition": "2"
+                    }
                   ]
 }
-
+```
 
