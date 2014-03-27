@@ -7,35 +7,29 @@ Here's what you can do with OwnTracks for [[iOS]]:
 * Open the file on the device with OwnTracks
 
 Here is a sample waypoints file which follows the settings as explained
-above. Boolean values are represented as `0` (false) or `1` (true).  The `_type`
+in [[JSON]]. Boolean values are represented as `0` (false) or `1` (true).  The `_type`
 entry is mandatory, all other entries are optional; they are replaced by built-in
 defaults if not specified.
 
 ```json
 {
-    "_type": "configuration",
-    "deviceid": "phone",
-    "clientid": "jane-phone",
-    "subscription": "owntracks/#",
-    "topic": "owntracks/jane/phone",
-    "host": "broker.my.net",
-    "user": "jane",
-    "pass": "secr3t",
-    "will": "lwt",
-    "willtopic": "",
-    "subscriptionqos": "1",
-    "qos": "2",
-    "port": "8883",
-    "keepalive": "60",
-    "willqos": "1",
-    "retain": "1",
-    "tls": "1",
-    "auth": "1",
-    "clean": "0",
-    "willretain": "0",
-    "mindist": "200",
-    "mintime": "180",
-    "monitoring": "1",
-    "ab": "0"
+    "_type": "waypoints",
+    "waypoints" : [
+                    { "_type" : "waypoint",
+		      "tst": "100000000",
+                      "lat": "50.0",
+                      "lon": "8.0",
+                      "rad": "100",
+                      "desc" : "fifty/eight"
+                    }, 
+                    { "_type" : "waypoint",
+		      "tst": "100000001",
+                      "lat": "40.0",
+                      "lon": "-8.0",
+                      "rad": "500",
+                      "desc" : "forty/minus-eight"
+                    }
+                  ]
 }
+
 ```
