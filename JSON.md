@@ -125,6 +125,7 @@ This section is under construction and subject to change
     "_type": "waypoints",
     "waypoints" : [
                     { "_type" : "waypoint",
+                      "tst": "nnnnnnnnnn",          "comment": "timestamp, is unique key for storage",
                       "lat": "nn.nnn",
                       "lon": "nn.nnn",
                       "rad": "nnn",
@@ -133,6 +134,7 @@ This section is under construction and subject to change
                       "transition": "1",            "comment": "Android only, transitions: 1 = enter, 2 = leave, 3 = enter & leave, in IOS always enter & leave"
                     }, 
                     { "_type" : "waypoint",
+                      "tst": "nnnnnnnnnn",
                       "lat": "nn.nnn",
                       "lon": "nn.nnn",
                       "rad": "nnn",
@@ -143,4 +145,3 @@ This section is under construction and subject to change
                   ]
 }
 ```
-
