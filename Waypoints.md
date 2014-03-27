@@ -55,3 +55,5 @@ available with a subscription to `owntracks/#`.
 
 The OwnTracks apps may keep track of waypoints, e.g. for displaying to users. 
 
+For convenience, waypoints can be loaded remotely: [[Remote ]].
+
