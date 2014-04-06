@@ -93,7 +93,7 @@ This section is under construction and subject to change
     "willTopic": "",                           "comment": "was 'willtopic' in IOS pre 6.2",
     "subQos": "1",                             "comment": "was 'subscriptionqos' in IOS pre 6.2",
     "pubQos": "2",                             "comment": "was 'qos' in IOS pre 6.2",
-    "pubInterval : "30",
+    "pubInterval" : "30",
     "port": "8883",
     "keepalive": "60",
     "willQos": "1",                            "comment": "was 'willqos' in IOS pre 6.2",
