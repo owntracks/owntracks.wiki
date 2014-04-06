@@ -93,6 +93,7 @@ This section is under construction and subject to change
     "willTopic": "",                           "comment": "was 'willtopic' in IOS pre 6.2",
     "subQos": "1",                             "comment": "was 'subscriptionqos' in IOS pre 6.2",
     "pubQos": "2",                             "comment": "was 'qos' in IOS pre 6.2",
+    "pubInterval : "30",
     "port": "8883",
     "keepalive": "60",
     "willQos": "1",                            "comment": "was 'willqos' in IOS pre 6.2",
@@ -104,9 +105,12 @@ This section is under construction and subject to change
     "willRetain": "0",                         "comment": "was 'willretain' in IOS pre 6.2",
     "locatorDisplacement": "200",              "comment": "was 'mindist' in IOS pre 6.2",
     "locatorInterval": "180",                  "comment": "was 'mintime' in IOS pre 6.2",
+    "locatorAccuracyBackground" : "2",          "comment": "0 == high power, 1 == balanced power, 2 == low power, 3 == no power"
+    "locatorAccuracyForeground" : "0"          "comment": "0 == high power, 1 == balanced power, 2 == low power, 3 == no power"
     "monitoring": "1",                         "comment": "IOS only",
     "positions": "50",                         "comment": "IOS only, number of positions to keep and display",
     "connectionAdvancedMode" : "0",            "comment": "Android only",
+    "autostartOnBoot" : "0",                    "comment": "Android only", 
     "pubIncludeBattery" : "0",                 "comment": "Android only, in IOS alway on",
     "sub" : "0",                               "comment": "Android only, subscription enabled for contacts, in IOS always subscribed",
     "pub" : "0",                               "comment": "Android only, auto publish, in IOS controlled by 'monitoring'",
