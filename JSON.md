@@ -105,7 +105,7 @@ This section is under construction and subject to change
     "willRetain": "0",                         "comment": "was 'willretain' in IOS pre 6.2",
     "locatorDisplacement": "200",              "comment": "was 'mindist' in IOS pre 6.2",
     "locatorInterval": "180",                  "comment": "was 'mintime' in IOS pre 6.2",
-    "locatorAccuracyBackground" : "2",          "comment": "0 == high power, 1 == balanced power, 2 == low power, 3 == no power"
+    "locatorAccuracyBackground" : "2",          "comment": "0 == high power, 1 == balanced power, 2 == low power, 3 == no power",
     "locatorAccuracyForeground" : "0",          "comment": "0 == high power, 1 == balanced power, 2 == low power, 3 == no power",
     "monitoring": "1",                         "comment": "IOS only",
     "positions": "50",                         "comment": "IOS only, number of positions to keep and display",
