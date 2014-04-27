@@ -66,19 +66,21 @@ Waypoints denote a specific geographical location that you want to keep track of
 
 ```json
 {
-    "_type" : "waypoint",
-    "desc"  : "Free text entered on device",
-    "lat"   : "x.xxxxxx",       
-    "lon"   : "y.yyyyyy",        
-    "rad"   : "xxx",
-    "tst"   : "nnnnn"
+    "_type"  : "waypoint",
+    "desc"   : "Free text entered on device",
+    "lat"    : "x.xxxxxx",       
+    "lon"    : "y.yyyyyy",        
+    "rad"    : "xxx",
+    "tst"    : "nnnnn",
+    "shared" : "1" ,                           "comment" : "location messages of shared waypoints will contain a desc and event attribute. Not shared ones will only contain an event attribute"
 }
 ```
 
 Note that the timestamp (`tst`) is the timestamp of waypoint _creation_ even if it was subsequently modified by the user. (See [[waypoints|Waypoints]].)
 
 ### `_type=configuration`
-This section is under construction and subject to change
+The device configuration can be imported and exported as JSON. The exported configuration can contain an array of waypoints that are defined on the device. 
+
 ```json
 {
     "_type": "configuration",
@@ -119,7 +121,30 @@ This section is under construction and subject to change
     "notificationLocation" : "0",              "comment": "Android only, show last reported location in notification, off in IOS",
     "notificationGeocoder" : "0",              "comment": "Android only, resolve location in notification to address, in IOS only resolved when in show details",
     "notificationTickerOnPublish" : "0",       "comment": "Android only, show a ticker on successful publishes, always off in IOS", 
-    "notificationTickerOnGeofenceTransition" : "0", "comment": "Android only, show a ticker when the devices enters or leaves a geofence, always on in IOS"
+    "notificationTickerOnGeofenceTransition" : "0", "comment": "Android only, show a ticker when the devices enters or leaves a geofence, always on in IOS", 
+    "remoteCommandReportLocation" : "0", "comment" : "Android only, respond to reportLocation remote command"
+    "remoteCommandDump" : "0", "comment" : "Android only, respond to dump remote command",
+    "remoteConfiguration" : "0", "comment" : "Android only, respond to remote configuration messages",
+    "waypoints" : [
+                    { "_type" : "waypoint",
+                      "tst": "nnnnnnnnnn",          "comment": "timestamp, is unique key for storage",
+                      "lat": "nn.nnn",
+                      "lon": "nn.nnn",
+                      "rad": "nnn",
+                      "shared": "1",                "comment": "Android only, in IOS always shared",
+                      "desc" : "blabla",
+                      "transition": "1",            "comment": "Android only, transitions: 1 = enter, 2 = leave, 3 = enter & leave, in IOS always enter & leave"
+                    }, 
+                    { "_type" : "waypoint",
+                      "tst": "nnnnnnnnnn",
+                      "lat": "nn.nnn",
+                      "lon": "nn.nnn",
+                      "rad": "nnn",
+                      "shared": "0",
+                      "desc" : "blabla",
+                      "transition": "2"
+                    }
+                  ]
 }
 ```
 
