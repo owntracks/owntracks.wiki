@@ -60,9 +60,14 @@ The icons on the bottom row are as follows:
   - filled arrow - map does follow the current location
   - upward pointing arrow - map does follow the current location and heading
   - friends symbol - map zooms out to show the positions of all friends
-2. Type of map display.
+2. Type of map display (map, satellite or hybrid).
 3. The "Pin". Tapping this will deliver your current position to the MQTT broker immediately.
 4. Mode: filled circle is automatic, empty cirle is manual, car is move-mode.
+5. Beacon: iBeacon indicator
+   - RED = inside iBeacon region
+   - BLUE = not within an iBeacon region
+   - GRAY = iBeacon status not available
+   - flashing = continously updating iBeacon distances (a.k.a. ranging)
 5. Status
   - BLUE=IDLE, no connection established
   - GREEN=CONNECTED, server connection established
@@ -112,6 +117,18 @@ new location when coming home or leaving home even if you do not move more than
 500m. Share your favorite places with your friends ("Best Sushi in Town"). Keep
 a private note ("Parked Car here").
 
+### Region Monitoring with iBeacons
+
+Rather than setting the radius, you may add your iBeacon's UUID and optionally major and minor numbers
+to the description to start region monitoring using iBeacons.
+
+e.g.
+* 'myBeacon:CA271EAE-5FA8-4E80-8F08-2A302A95A959:0001:CAFE'
+reports region with description 'myBeacon' when the iBeacon identified with UUID = CA..., major = 0001 and minor = CAFE is in proximity
+
+* 'myBeacons:CA271EAE-5FA8-4E80-8F08-2A302A95A959'
+reports region with description 'myBeacons' when any iBeacon identified with UUID = CA..., with major and minor numbers irrelevant is in proximity
+
 ### Remote configuration
 
 You can help your friends customize their copy of OwnTracks with [[remote configuration|RemoteConfig]].
@@ -149,10 +166,11 @@ The Application supports background-mode
 2. Second Button is Map Mode: Map, Satellite, Hybrid
 3. Third Button: Pin to publish manually (purple color), automatic publishes are red pins
 4. Forth Button: Publish mode: manually (empty circle), normal (filled circle), move mode (car)
-5. Fifth Button: Connection on/off (reconnect) and colored indicator for connection status
+5. Fifth Button: iBeacon Ranging on/off (Full size: ranging off, small size/blinking, ranging on)
+6. Sixth Button: Connection on/off (reconnect) and colored indicator for connection status
 
 Status: shows URL and last error (invalid user or password, etc) as well as
-topic, subscription.
+effective settings, links to the documentation and the settings screens.
 
 As from 5.4, taps on buttons are acknowledged by a short action sheet which pops up from the bottom of the screen.
 
@@ -217,12 +235,18 @@ Waypoints shared by other users are displayed on the map and are visible in the 
 
 If the description is non-empty and a radius > 0 (meters) is set, the app starts monitoring the circular region around the coordinate. A region may be 'waypoint'.
 The regions are shown on the map as blue-ish circles. If the device is within a region, the corresponding circle turns red-ish.
+
+If the description is non-empty and includes a value UUID for an iBeacon, the app starts monitoring the iBeacon region. e.g. 'myBeacons:CA271EAE-5FA8-4E80-8F08-2A302A95A959'
+monitors any iBeacon identified with UUID = CA..., with major and minor numbers irrelevant.
+
 Everytime the devices enters or leaves a monitored region, an additional location message is published to the MQTT broker.
 
 Use cases:
 * Define a `home` region to insure that the device publishes a new location when coming home or leaving home even if you do not move more than 500m.
 * Share your favorite places with your friends ("Best Sushi in Town").
 * Keep a private note ("Parked Car here").
+* Use iBeacons to accurately report enter/leave events for your home
+* Use iBeacons to publish enter/leave events for individual rooms/floors in your home
 
 
 ### Why do location publishes sometimes seem to cease to work?
@@ -259,4 +283,3 @@ To avoid the situation, don't switch to manual mode.
 This is mainly due to apps not being active whilst in background on iOS. The
 operating system wakes up the app upon detection of a location change, which
 doesn't happen when you're stationary.
-
