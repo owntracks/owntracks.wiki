@@ -6,6 +6,8 @@ OwnTracks publishes its message payloads in [JSON](http://www.json.org) format. 
 | `lwt`                                     |   Y    |   Y     |
 | `deviceToken`                             |   Y    |   N     |
 | `waypoint`                                |   Y    |   Y     |
+| `waypoints`                               |   Y    |   Y     |
+| `beacon`                                  |   Y    |   N     |
 
 
 ### `_type=location`
@@ -172,5 +174,27 @@ The device configuration can be imported and exported as JSON. The exported conf
                       "transition": "2"
                     }
                   ]
+}
+```
+
+### `_type=beacon`
+```json
+{
+        "_type":"beacon",
+        "uuid":"CA271EAE-5FA8-4E80-8F08-2A302A95A959",
+        "major":1,
+        "minor":1,
+        "tst":"1399028969",
+        "acc":6,     "comment":"The accuracy of the proximity value, measured in meters from thebeacon.",
+        "rssi":-74,  "comment":"The received signal strength of the beacon, measured in decibels.
+                                The theoretical relationship between RSSI and distance is something like
+                                this: RSSI[dbm] = −(10n log10(d) − A) where d is the distance and A is
+                                the offset which is the measured RSSI 1 meter point away from the
+                                Bluetooth Low Energy device.",
+        "prox":0,    "comment":"The relative distance to the beacon
+	                        0 = The proximity of the beacon could not be determined.
+	                        1 = The beacon is in the user’s immediate vicinity.
+	                        2 = The beacon is relatively close to the user.
+	                        3 = The beacon is far away."
 }
 ```
