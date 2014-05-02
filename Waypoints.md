@@ -10,7 +10,7 @@ Additionally, if you've configured a geo-fence, a `location` message will
 contain the elements:
 
 * `rad`ius (if its value is greater than 0)
-* `desc`ription with the name you set for the waypointm
+* `desc`ription with the name you set for the waypoint
 * `event` with a value of `"enter"` or `"leave"`, depending on
    whether the device is entering or leaving a configured region, respectively.
 
@@ -56,3 +56,13 @@ available with a subscription to `owntracks/#`.
 The OwnTracks apps may keep track of waypoints, e.g. for displaying to users. 
 
 For convenience, waypoints can be loaded remotely: [[Remote-Loading-of-Waypoints]].
+
+# Setting up iBeacons
+
+If you want to monitor an iBeacon region rather than a circular region set the radius to zero (0) and add the beacon identifier to the description separated by a colon (:).
+
+You add the UUID of the beacon to the description and may specify the major and minor identifier numbers of the beacons in hex.
+
+When the UUID is valid, iBeacon monitoring will start.
+
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/waypoints/ibeacon-config.jpg)
