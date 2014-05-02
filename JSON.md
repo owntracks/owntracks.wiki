@@ -125,7 +125,7 @@ The device configuration can be imported and exported as JSON. The exported conf
     "notificationGeocoder" : "0",              "comment": "Android only, resolve location in notification to address, in IOS only resolved when in show details",
     "notificationTickerOnPublish" : "0",       "comment": "Android only, show a ticker on successful publishes, always off in IOS", 
     "notificationTickerOnGeofenceTransition" : "0", "comment": "Android only, show a ticker when the devices enters or leaves a geofence, always on in IOS", 
-    "remoteCommandReportLocation" : "0", "comment" : "Android only, respond to reportLocation remote command"
+    "remoteCommandReportLocation" : "0", "comment" : "Android only, respond to reportLocation remote command",
     "remoteCommandDump" : "0", "comment" : "Android only, respond to dump remote command",
     "cmd" : "0", "comment" : "IOS only, respond to remote commands",
     "remoteConfiguration" : "0", "comment" : "Android only, respond to remote configuration messages",
