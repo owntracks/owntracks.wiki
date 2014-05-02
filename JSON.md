@@ -112,6 +112,7 @@ The device configuration can be imported and exported as JSON. The exported conf
     "locatorAccuracyBackground" : "2",          "comment": "0 == high power, 1 == balanced power, 2 == low power, 3 == no power",
     "locatorAccuracyForeground" : "0",          "comment": "0 == high power, 1 == balanced power, 2 == low power, 3 == no power",
     "monitoring": "1",                         "comment": "IOS only",
+    "ranging": "",                             "comment": "IOS only",
     "positions": "50",                         "comment": "IOS only, number of positions to keep and display",
     "connectionAdvancedMode" : "0",            "comment": "Android only",
     "autostartOnBoot" : "0",                    "comment": "Android only", 
@@ -126,6 +127,7 @@ The device configuration can be imported and exported as JSON. The exported conf
     "notificationTickerOnGeofenceTransition" : "0", "comment": "Android only, show a ticker when the devices enters or leaves a geofence, always on in IOS", 
     "remoteCommandReportLocation" : "0", "comment" : "Android only, respond to reportLocation remote command"
     "remoteCommandDump" : "0", "comment" : "Android only, respond to dump remote command",
+    "cmd" : "0", "comment" : "IOS only, respond to remote commands",
     "remoteConfiguration" : "0", "comment" : "Android only, respond to remote configuration messages",
     "waypoints" : [
                     { "_type" : "waypoint",
