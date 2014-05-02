@@ -36,6 +36,8 @@ defaults if not specified.
     "mindist": "200",
     "mintime": "180",
     "monitoring": "1",
-    "ab": "0"
+    "ab": "0",
+    "ranging": "0"
+    "cmd": "0"
 }
 ```
