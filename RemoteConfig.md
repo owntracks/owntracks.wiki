@@ -37,7 +37,7 @@ defaults if not specified.
     "mintime": "180",
     "monitoring": "1",
     "ab": "0",
-    "ranging": "0"
+    "ranging": "0",
     "cmd": "0"
 }
 ```
