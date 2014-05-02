@@ -51,7 +51,7 @@ At this time you should check that the MQTT broker is actually receiving locatio
 
 Let's look at the main screen for a moment:
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/71.jpg)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/71.png)
 
 The icons on the bottom row are as follows:
 
