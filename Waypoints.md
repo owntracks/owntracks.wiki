@@ -61,6 +61,8 @@ For convenience, waypoints can be loaded remotely: [[Remote-Loading-of-Waypoints
 
 If you want to monitor an iBeacon region rather than a circular region set the radius to zero (0) and add the beacon identifier to the description separated by a colon (:).
 
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/waypoints/b-waypoint-config-ibeacon.png)
+
 You add the UUID of the beacon to the description and may specify the major and minor identifier numbers of the beacons in hex.
 
 When the UUID is valid, iBeacon monitoring will start.

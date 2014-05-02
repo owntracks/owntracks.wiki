@@ -51,7 +51,7 @@ At this time you should check that the MQTT broker is actually receiving locatio
 
 Let's look at the main screen for a moment:
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-06.jpg)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/71.jpg)
 
 The icons on the bottom row are as follows:
 
@@ -176,7 +176,7 @@ As from 5.4, taps on buttons are acknowledged by a short action sheet which pops
 
 As from version 5.4, the progress/backlog of messages either queued or waiting for acknowledgement is now shown at the bottom of the map.
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-stretchbar.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/71-detail.png)
 
 The progress bar is hidden if no messages are to be sent and appeares only if
 messages are queued / unacknowledged.
