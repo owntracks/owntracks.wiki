@@ -69,7 +69,8 @@ Select the _Friends_ button to see a list of friends:
 
 ![](https://raw.github.com/wiki/owntracks/owntracks/assets/friends/ios/ios-friends-01.png)
 
-Tapping on one of the friends, performs a reverse geo-coding to show address. Furthermore, a click on the little right-arrow shows the last 3 locations of that friend.
+Tapping on one of the friends, performs a reverse geo-coding to show address. Furthermore, a click on the little right-arrow shows the last location and
+all shared waypoints of that friend.
 
 ## Who is that?
 

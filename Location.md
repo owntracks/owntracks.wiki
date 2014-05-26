@@ -22,8 +22,7 @@ The iOS app offers 3 modes of location publication:
 * _Significant location change_ mode
 * _Move_ mode
 
-In addition to this, there's also an independent mode we call _Region
-Monitoring_ (a.k.a. Geo Fence).
+In addition to this, there's also _Region Monitoring_ (a.k.a. Geo Fence) and _iBeacon Monitoring_ and _iBeacon Ranging_.
 
 #### MOVE mode 
 
@@ -55,20 +54,37 @@ Examples:
 #### MANUAL mode
 
 The app doesn't monitor location changes in MANUAL mode while in background.
-The user has to press the location button to publish the current location.
+The user has to publish the current location explicitly via the UI.
 
 #### REGION monitoring
 
-The app user may mark a previously manually published location as a region and
-specify a monitoring radius in meters. The app will publish the location
+The app user may mark a previously manually published or manually created 
+location as a monitored circular region by specifying a monitoring radius in meters.
+The app will publish the location
 additionally everytime the device leaves or enters one of the regions, and the
 published data contains an indication of whether the device is entering or
 leaving the region.
 
 Region monitoring is not related to one of the location publication modes and
 works independently. It is switched on when a region is setup with description
-and radius. To switch region monitoring off, all regions have to be deleted or
+and radius. To switch region monitoring off, all regions have to be 
 unmarked (by setting radius to 0).
 
 Regions are shown on the map display in transparent blue or red circles. Red
 indicates the device is is within the region.
+
+#### iBeacon monitoring
+
+The app user may mark a previously manually published or manually created location
+as a monitored beacon region by appending a beacon uuid to the region's name.
+The app will publish the location
+additionally everytime the device leaves or enters one of the beacon regions, and the
+published data contains an indication of whether the device is entering or
+leaving the region.
+
+Region monitoring is not related to one of the location publication modes and
+works independently. It is switched on when a region's name has a valid uuid
+appended.
+
+If the device is within a monitored beacon region, the the beacon indicator
+is shown in red, otherwise blue meaning device is not in any iBeacon region.

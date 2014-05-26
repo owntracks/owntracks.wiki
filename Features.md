@@ -4,8 +4,8 @@ of supported features is concernened. This table summarizes the current status.
 
 | Feature                                   |  iOS   | Android |
 | ----------------------------------------- | :----: | :-----: |
-| [[Location reporting|Location]]             |   Y    |   Y     |
-| [[TLS]] with system cert                      |   Y    |   Y     |
+| [[Location reporting|Location]]           |   Y    |   Y     |
+| [[TLS]] with system cert                  |   Y    |   Y     |
 | TLS with cert in filesystem               |   -    |   Y     |
 | Plain connections (no TLS)                |   Y    |   Y     |
 | Username/password authentication          |   Y    |   Y     |
@@ -23,7 +23,9 @@ of supported features is concernened. This table summarizes the current status.
 | Geofencing                                |   Y    |   Y     |
 | [[Waypoints]]                             |   Y    |   Y     |
 | Location data (payload) [[published as JSON|JSON]] |   Y    |   Y     |
-| [[Remote configuration|RemoteConfig]]                      |   Y    |         |
+| [[Remote configuration|RemoteConfig]]     |   Y    |         |
+| [[iBeacons]]                              |   Y    |         |
+| [[Step-Counting]]                         |   Y    |         |
 
 
 ### Android
@@ -64,7 +66,9 @@ of supported features is concernened. This table summarizes the current status.
 * UI is iOS7 compliant
 
 * Monitors "significant location changes" as defined by Apple Inc. (about 5 minutes AND 
-  "significant location changes" (>500m)) or as described in Move Mode below. In addition version >= 5.3 supports region monitoring (aka geo fences).
+  	"significant location changes" (>500m)) or as described in Move Mode below.
+	In addition version >= 5.3 supports circular region monitoring (aka geo fences).
+	In addition version >= 7.7 supports iBeacon region monitoring and ranging.
 
 * publishes this locations via MQTT to the configured server while in foreground and background.
 

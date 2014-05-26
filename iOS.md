@@ -1,189 +1,101 @@
-After [downloading and installing the iPhone
-app](https://itunes.apple.com/en/app/mqttitude/id692424691?mt=8), resist the
-temptation to launch it. Instead, go to your device's _Settings_, and locate
-_OwnTracks.  Click on that.
+## Startup
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-02.jpg)
+After [downloading and installing the iPhone/iPad app](https://itunes.apple.com/en/app/mqttitude/id692424691?mt=8), start it
+up.
+
+You will see the launch image
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-lauch.png)
+
+followed by OwnTracks' main screen. When the main screen appeares it shows the title bar
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-title-on.png)
+
+but hides it after a few seconds to give more room for the map (examples show iPhone 3 1/2", but looks similar on iPhone 4" and iPad).
+
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-title-off.png)
+
+The first time you start the app, the system asks you to give OwnTracks access to your location. Please hit OK.
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-use-location.png)
+
+Now you'll notice the connection indicator in _red_ (iPhone top/right, iPad bottom/right). Let's head to settings by
+using the _Settings_ tab on the iPhone or by activating the popover menu (hit 'Friends' button on bottom/left) and then _Settings_ tab on the iPad.
+
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-friends.png)
+
+## Settings
 
 You're now in the settings panel for OwnTracks, and there are some things
 you have to change. (See [[general settings|Settings]] for additional information.)
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-03.jpg)
-
+Don't get overwhelmed by the number of settings, there are only 4 things you need to change (marked with an asterisk '*').
 1. _DeviceID_ is a short name you'll give your device. Good examples could be `iphone`, `myphone`, or `xyzz90`.
 2. _Host_ is the host name or IP address of your MQTT broker. (The port defaults to 8883 because we default to using TLS.)
 3. _UserID_ is your username on the broker. Even if your broker doesn't enforce authentication, you _must set a UserID_.
 4. _Password_ is the password for _UserID_.
 
-For example, I've set the following:
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings1.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings2.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings3.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings4.png)
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-04.jpg)
+After adjusting your settings, you can check the MQTT broker connection by hitting _Check_ and watch the status change or look at the detail status screen (information button right of connection status in the first row).
 
-Now launch OwnTracks.
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-check.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-ok.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-nok.png)
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-09.jpg)
+You do not need to fill out all fields, however to check the effective values have a look by hitting the information button to the right of UserID, ClientID, Topic or Will Topic.
 
-The first time you launch the app, you'll be asked to confirm that the app
-wants to use your location. You'll also be asked whether it may access your
-contacts data, which you should allow. (If you change your mind later, _Privacy_ in
-_General settings_ allows you to disable the feature.)
+Quality of Service (QoS) settings for Reporting, Subscription or Will are indicated next to the descriptive label and can be altered by selecting the corresponding value after opening the detail selection screen.
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-01.jpg)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-qos.png)
 
+Scroll down to the bottom of the screen to find the current application version, license information, a link to this documentation and the possibility to export all settings.
 
-You'll then see the app's main screen, and the connection to the [[MQTT
-broker|MQTTbroker]] is attempted.
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-export.png)
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-08.jpg)
-
-Verify the _Effective Settings_ by a click on _Status_. This shows you the URL
-the app is using, and importantly, the _DeviceID_ and _Topic_ it's using. By
-default the _base topic_  is constructed from the constant `owntracks`, your _userid_,
-and  your _deviceid_.
-
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-05.jpg)
+If you have successfully connected to your MQTT broker, switch the the main screen again (use the OwnTracks tab on iPhone or tap on the map on iPad).
 
 ### Follow your broker
 
 At this time you should check that the MQTT broker is actually receiving location messages. (See [[MQTT broker|MQTTbroker]] on how to do this.)
 
-### Main screen
+### Main Screen
 
 Let's look at the main screen for a moment:
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/71.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-start.png)
 
-The icons on the bottom row are as follows:
+The icons on the bottom/top (iPad/iPhone) row are as follows:
 
-1. Map Follow Mode:
-  - outlined arrow - map does not follow user's location (indicated by blue spot)
-  - filled arrow - map does follow the current location
-  - upward pointing arrow - map does follow the current location and heading
-  - friends symbol - map zooms out to show the positions of all friends
-2. Type of map display (map, satellite or hybrid).
-3. The "Pin". Tapping this will deliver your current position to the MQTT broker immediately.
-4. Mode: filled circle is automatic, empty cirle is manual, car is move-mode.
-5. Beacon: iBeacon indicator
-   - RED = inside iBeacon region
-   - BLUE = not within an iBeacon region
-   - GRAY = iBeacon status not available
-   - flashing = continously updating iBeacon distances (a.k.a. ranging)
-5. Status
-  - BLUE=IDLE, no connection established
-  - GREEN=CONNECTED, server connection established
-  - AMBER=ERROR OCCURED, WAITING FOR RECONNECT, app will automatically try to reconnect to the server
-  - RED=ERROR, no connection to the server possible or transient errror condition
-
-Tap on _Friends_ to see your position.
-
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-07.jpg)
-
-### Expert stuff
-
-The app's settings has a number of additional _Expert_ settings:
-
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-10.jpg)
-
-
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-11.jpg)
-
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-12.jpg)
-
-### Waypoints
-
-All manually published locations can be edited (by tapping on the `(I)` to add
-a description. If the _Share_ flag is on, this waypoint is published to the
-[[MQTT broker|MQTTbroker]] along with its location information. Setting a
-description helps you remember particular points of interest.
-
-If a description is entered and the share flag set, the location is published
-to the MQTT broker as a waypoint once. Waypoints shared by other users are
-displayed on the map and are visible in the _Friends/Locations_ table.
-
-### Region monitoring (a.k.a. Geo Fences)
-
-If the waypoint description is non-empty and a radius > 0 (meters) is set, the
-app starts monitoring the circular region around the specified coordinates. 
-Regions are shown on the map as blue-ish circles. If the
-device is within a region, the corresponding circle turns red-ish. Every time
-the devices enters or leaves a monitored region, an additional location message
-is published to the MQTT broker, specifying whether the device is entering or leaving
-said region.
-
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/b-ZZ1E3DDB8F.jpg)
-
-For example, you can define a home region to ensure that the device publishes a
-new location when coming home or leaving home even if you do not move more than
-500m. Share your favorite places with your friends ("Best Sushi in Town"). Keep
-a private note ("Parked Car here").
-
-### Region Monitoring with iBeacons
-
-Rather than setting the radius, you may add your iBeacon's UUID and optionally major and minor numbers
-to the description to start region monitoring using iBeacons.
-
-e.g.
-* 'myBeacon:CA271EAE-5FA8-4E80-8F08-2A302A95A959:0001:CAFE'
-reports region with description 'myBeacon' when the iBeacon identified with UUID = CA..., major = 0001 and minor = CAFE is in proximity
-
-* 'myBeacons:CA271EAE-5FA8-4E80-8F08-2A302A95A959'
-reports region with description 'myBeacons' when any iBeacon identified with UUID = CA..., with major and minor numbers irrelevant is in proximity
-
-### Remote configuration
-
-You can help your friends customize their copy of OwnTracks with [[remote configuration|RemoteConfig]].
-
-### Map Display
-
-* Displays a map with the current location and marks the last ~50 locations with timestamp and topic
-
-* Shows a button to center the map on the current location and follow the current user location
-
-* Shows a button to zoom out until all marked locations of user and friends are displayed.
-
-* Connection indicator light shows current status of the MQTT server connection
-  The server connection is established automatically when a new location shall be published.
-  When the applicationo is moved to background, the connection is disconnected.
-	* BLUE=IDLE, no connection established
-	* GREEN=CONNECTED, server connection established
-	* AMBER=ERROR OCCURED, WAITING FOR RECONNECT, app will automatically try to reconnect to the server
-	* RED=ERROR, no connection to the server possible or transient errror condition
-
-### Move mode
-
-* See [[Location]].
-
-### Background Mode
-
-The Application supports background-mode
-* "significant location changes" are automatically published to the [[MQTT broker|MQTTbroker]]
-* app shows an application badge indicating the number of sent location updates since the app went into background mode
-* app shows notifications (in notification center) when publishing the user's location
-
-### UI buttons
-
-1. First Button is User Tracking Mode: Follow with Heading, follow view north, show all friends, don't follow
-2. Second Button is Map Mode: Map, Satellite, Hybrid
-3. Third Button: Pin to publish manually (purple color), automatic publishes are red pins
-4. Forth Button: Publish mode: manually (empty circle), normal (filled circle), move mode (car)
-5. Fifth Button: iBeacon Ranging on/off (Full size: ranging off, small size/blinking, ranging on)
-6. Sixth Button: Connection on/off (reconnect) and colored indicator for connection status
-
-Status: shows URL and last error (invalid user or password, etc) as well as
-effective settings, links to the documentation and the settings screens.
-
-As from 5.4, taps on buttons are acknowledged by a short action sheet which pops up from the bottom of the screen.
-
-As from version 5.4, the progress/backlog of messages either queued or waiting for acknowledgement is now shown at the bottom of the map.
-
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/iphone/71-detail.png)
-
-The progress bar is hidden if no messages are to be sent and appeares only if
-messages are queued / unacknowledged.
+1. First Button is User Tracking Mode
+2. Second Button is Monitoring Mode and Indicator
+	- a `PAUSE` symbol indicates no automatic location monitoring 
+	- a `PLAY`symbol indicates significant location monitoring
+	- a `FAST FORWARD` indicates move mode monitoring
+	(See [[Location]])
+3. Third Button is Beacon Mode and Indicator
+	- RED = inside iBeacon region
+	- BLUE = not within an iBeacon region
+	- GRAY = iBeacon status not available
+	- flashing = continously updating iBeacon distances (a.k.a. ranging)
+4. Forth Button is Connection Switch and Indicator
+	- BLUE=IDLE, no connection established
+	- GREEN=CONNECTED, server connection established
+	- AMBER=ERROR OCCURED, WAITING FOR RECONNECT, app will automatically try to reconnect to the server
+	- RED=ERROR, no connection to the server possible or transient errror condition
+	- animated size changes indicate outgoing messages
 
 The system network activity indicator (in top status bar) is now used to indicate actual
 transmission of messages.
 
+To switch Map Mode, Monitoring Mode, Beacon Ranging and Switch Connection, tap on the corresponding button and select one of the displayed options:
+
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-map-modes.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-monitoring.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-ranging.png)
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-conenction.png)
+
+Tap on Map Mode Follow to see your position.
 
 ### Friends
 
@@ -191,8 +103,13 @@ The [[Friends]] feature shows self and all Friends published by the server,
 their picture or OwnTracks default icon, and their last location.  Tapping on
 the entry switches back to map centered on friend's last location.
 
+The first time you launch the app you'll also be asked whether it may access your
+contacts data, which you should allow. (If you change your mind later, _Privacy_ in
+_General settings_ allows you to disable the feature.)
+
 Tapping on the disclosure indicator (little right-arrow) lists all received locations of the friend.
-App keeps track of last 100 automatic own locations and 3 locations of others. Tapping on location entry centers the map on the selected location.
+App keeps track of a number (see Settings) of own locations and the last location and sharedpoint of others.s
+ Tapping on an location entry centers the map on the selected location.
 
 If the location was set manually, a disclosure indicator allows changing the remark of the location (e.g. parked my car here!, started my run here!). Manual locations can only be deleted manually.
 
@@ -248,6 +165,49 @@ Use cases:
 * Use iBeacons to accurately report enter/leave events for your home
 * Use iBeacons to publish enter/leave events for individual rooms/floors in your home
 
+### Waypoints
+
+All manually published locations can be edited (by tapping on the `(I)` to add
+a description. If the _Share_ flag is on, this waypoint is published to the
+[[MQTT broker|MQTTbroker]] along with its location information. Setting a
+description helps you remember particular points of interest.
+
+If a description is entered and the share flag set, the location is published
+to the MQTT broker as a waypoint once. Waypoints shared by other users are
+displayed on the map and are visible in the _Friends/Locations_ table.
+
+### Region monitoring (a.k.a. Geo Fences)
+
+If the waypoint description is non-empty and a radius > 0 (meters) is set, the
+app starts monitoring the circular region around the specified coordinates. 
+Regions are shown on the map as blue-ish circles. If the
+device is within a region, the corresponding circle turns red-ish. Every time
+the devices enters or leaves a monitored region, an additional location message
+is published to the MQTT broker, specifying whether the device is entering or leaving
+said region.
+
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-notification-center.jpg)
+
+For example, you can define a home region to ensure that the device publishes a
+new location when coming home or leaving home even if you do not move more than
+500m. Share your favorite places with your friends ("Best Sushi in Town"). Keep
+a private note ("Parked Car here").
+
+### Region Monitoring with iBeacons
+
+Rather than setting the radius, you may add your iBeacon's UUID and optionally major and minor numbers
+to the description to start region monitoring using iBeacons.
+
+e.g.
+* 'myBeacon:CA271EAE-5FA8-4E80-8F08-2A302A95A959:0001:CAFE'
+reports region with description 'myBeacon' when the iBeacon identified with UUID = CA..., major = 0001 and minor = CAFE is in proximity
+
+* 'myBeacons:CA271EAE-5FA8-4E80-8F08-2A302A95A959'
+reports region with description 'myBeacons' when any iBeacon identified with UUID = CA..., with major and minor numbers irrelevant is in proximity
+
+### Remote configuration
+
+You can help your friends customize their copy of OwnTracks with [[remote configuration|RemoteConfig]].
 
 ### Why do location publishes sometimes seem to cease to work?
 
@@ -256,8 +216,7 @@ Here's what happens:
 If the app goes into Background, the connection is disconnected because the app
 cannot maintain the TCP connection in background.
 
-If you bring the app back into foreground, you'll notice the BLUE connection
-indicator, meaning disconnected, nothing to do.
+If you bring the app back into foreground, the app will re-connect.
 
 When a location change is recorded (no matter if manual, significant, move or
 region mode), a message is prepared and an attempt to connect to the broker is
@@ -267,19 +226,8 @@ started. If there is an error, connect will be retried after 2, 4, 8, ..., 64,
 BUT...
 
 If the application is in background or is sent to the background, retries are
-stopped until the next message is generated.
-
-When you are stationary (e.g. at home), nothing will happen. The queued
-messages will sit and wait until the app receives the next location event.
+restarted eventually - depending on IOS' background execution model about every 10 minutes.
 
 With automatic modes switched off, even when bringing the app to foreground, no
 new location updates are generated.
 
-Pressing the BLUE location indicator initiates a reconnect...the queue is
-emptied and published to the server.
-
-To avoid the situation, don't switch to manual mode.
-
-This is mainly due to apps not being active whilst in background on iOS. The
-operating system wakes up the app upon detection of a location change, which
-doesn't happen when you're stationary.
