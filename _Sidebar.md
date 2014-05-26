@@ -10,6 +10,7 @@ Apps
  * [[Backend]]
 
 Features
+ * [[Overview|Features]]
  * [[Friends]]
  * [[Waypoints]]
 
