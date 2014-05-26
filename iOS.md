@@ -4,7 +4,11 @@ After [downloading and installing the iPhone/iPad app](https://itunes.apple.com/
 up.
 
 You will see the launch image
+<<<<<<< HEAD
 <img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-lauch.png" width="200px" height="300px" />
+=======
+![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-launch.png)
+>>>>>>> FETCH_HEAD
 
 followed by OwnTracks' main screen. When the main screen appeares it shows the title bar
 <img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-title-on.png" width="200px" height="300px" />
