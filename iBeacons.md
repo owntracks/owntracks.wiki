@@ -1,11 +1,13 @@
-# What's an iBeacon
+### What's an iBeacon
 
-# Use cases
+__work_in_progress__
 
-# Setup
+### Use cases
 
-# Display
+### Setup
 
-# Control
+### Display
 
-# Messages
+### Control
+
+### Messages
