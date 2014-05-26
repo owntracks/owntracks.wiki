@@ -4,22 +4,22 @@ After [downloading and installing the iPhone/iPad app](https://itunes.apple.com/
 up.
 
 You will see the launch image
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-lauch.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-lauch.png" width="200px" height="300px" />
 
 followed by OwnTracks' main screen. When the main screen appeares it shows the title bar
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-title-on.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-title-on.png" width="200px" height="300px" />
 
 but hides it after a few seconds to give more room for the map (examples show iPhone 3 1/2", but looks similar on iPhone 4" and iPad).
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-title-off.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-title-off.png" width="200px" height="300px" />
 
 The first time you start the app, the system asks you to give OwnTracks access to your location. Please hit OK.
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-use-location.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-use-location.png" width="200px" height="300px" />
 
 Now you'll notice the connection indicator in _red_ (iPhone top/right, iPad bottom/right). Let's head to settings by
 using the _Settings_ tab on the iPhone or by activating the popover menu (hit 'Friends' button on bottom/left) and then _Settings_ tab on the iPad.
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-friends.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-friends.png" width="200px" height="300px" />
 
 ## Settings
 
@@ -32,26 +32,26 @@ Don't get overwhelmed by the number of settings, there are only 4 things you nee
 3. _UserID_ is your username on the broker. Even if your broker doesn't enforce authentication, you _must set a UserID_.
 4. _Password_ is the password for _UserID_.
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings1.png)
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings2.png)
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings3.png)
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings4.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings1.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings2.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings3.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-settings4.png" width="200px" height="300px" />
 
 After adjusting your settings, you can check the MQTT broker connection by hitting _Check_ and watch the status change or look at the detail status screen (information button right of connection status in the first row).
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-check.png)
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-ok.png)
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-nok.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-check.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-ok.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-nok.p" width="200px" height="300px" />ng)
 
 You do not need to fill out all fields, however to check the effective values have a look by hitting the information button to the right of UserID, ClientID, Topic or Will Topic.
 
 Quality of Service (QoS) settings for Reporting, Subscription or Will are indicated next to the descriptive label and can be altered by selecting the corresponding value after opening the detail selection screen.
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-qos.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-qos.png" width="200px" height="300px" />
 
 Scroll down to the bottom of the screen to find the current application version, license information, a link to this documentation and the possibility to export all settings.
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-export.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-export.png" width="200px" height="300px" />
 
 If you have successfully connected to your MQTT broker, switch the the main screen again (use the OwnTracks tab on iPhone or tap on the map on iPad).
 
@@ -63,7 +63,7 @@ At this time you should check that the MQTT broker is actually receiving locatio
 
 Let's look at the main screen for a moment:
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-start.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-start.png" width="200px" height="300px" />
 
 The icons on the bottom/top (iPad/iPhone) row are as follows:
 
@@ -90,10 +90,10 @@ transmission of messages.
 
 To switch Map Mode, Monitoring Mode, Beacon Ranging and Switch Connection, tap on the corresponding button and select one of the displayed options:
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-map-modes.png)
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-monitoring.png)
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-ranging.png)
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-conenction.png)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-map-modes.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-monitoring.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-ranging.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-conenction.png" width="200px" height="300px" />
 
 Tap on Map Mode Follow to see your position.
 
@@ -186,7 +186,7 @@ the devices enters or leaves a monitored region, an additional location message
 is published to the MQTT broker, specifying whether the device is entering or leaving
 said region.
 
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-notification-center.jpg)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-notification-center.jpg" width="200px" height="300px" />
 
 For example, you can define a home region to ensure that the device publishes a
 new location when coming home or leaving home even if you do not move more than
