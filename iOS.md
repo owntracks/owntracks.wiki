@@ -4,11 +4,7 @@ After [downloading and installing the iPhone/iPad app](https://itunes.apple.com/
 up.
 
 You will see the launch image
-<<<<<<< HEAD
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-lauch.png" width="200px" height="300px" />
-=======
-![](https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-launch.png)
->>>>>>> FETCH_HEAD
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-launch.png" width="200px" height="300px" />
 
 followed by OwnTracks' main screen. When the main screen appeares it shows the title bar
 <img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone4-title-on.png" width="200px" height="300px" />
@@ -23,7 +19,7 @@ The first time you start the app, the system asks you to give OwnTracks access t
 Now you'll notice the connection indicator in _red_ (iPhone top/right, iPad bottom/right). Let's head to settings by
 using the _Settings_ tab on the iPhone or by activating the popover menu (hit 'Friends' button on bottom/left) and then _Settings_ tab on the iPad.
 
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-friends.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-friends.png" width="300px" height="200px" />
 
 ## Settings
 
@@ -45,7 +41,7 @@ After adjusting your settings, you can check the MQTT broker connection by hitti
 
 <img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-check.png" width="200px" height="300px" />
 <img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-ok.png" width="200px" height="300px" />
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-nok.p" width="200px" height="300px" />ng)
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-error-nok.png" width="200px" height="300px" />
 
 You do not need to fill out all fields, however to check the effective values have a look by hitting the information button to the right of UserID, ClientID, Topic or Will Topic.
 
@@ -67,7 +63,7 @@ At this time you should check that the MQTT broker is actually receiving locatio
 
 Let's look at the main screen for a moment:
 
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-start.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-start.png" width="300px" height="200px" />
 
 The icons on the bottom/top (iPad/iPhone) row are as follows:
 
@@ -94,10 +90,10 @@ transmission of messages.
 
 To switch Map Mode, Monitoring Mode, Beacon Ranging and Switch Connection, tap on the corresponding button and select one of the displayed options:
 
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-map-modes.png" width="200px" height="300px" />
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-monitoring.png" width="200px" height="300px" />
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-ranging.png" width="200px" height="300px" />
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-conenction.png" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-map-modes.png" width="300px" height="200px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-monitoring.png" width="300px" height="200px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-ranging.png" width="300px" height="200px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/ipad-connection.png" width="300px" height="200px" />
 
 Tap on Map Mode Follow to see your position.
 
@@ -190,7 +186,7 @@ the devices enters or leaves a monitored region, an additional location message
 is published to the MQTT broker, specifying whether the device is entering or leaving
 said region.
 
-<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-notification-center.jpg" width="200px" height="300px" />
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-notification-center.jpg" width="300px" height="200px" />
 
 For example, you can define a home region to ensure that the device publishes a
 new location when coming home or leaving home even if you do not move more than
