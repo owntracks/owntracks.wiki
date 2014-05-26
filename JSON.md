@@ -242,9 +242,9 @@ The device configuration can be imported and exported as JSON. The exported conf
 }
 ```
 
-*`acc`	The accuracy of the proximity value, measured in meters from the beacon.
-*`rssi`	The received signal strength of the beacon, measured in decibels. The theoretical relationship between RSSI and distance is something like this: `RSSI[dbm] = −(10n log10(d) − A)` where d is the distance and A is the offset which is the measured RSSI 1 meter point away from the Bluetooth Low Energy device.
-*`prox`	The relative distance to the beacon where n indicates
+* `acc`	The accuracy of the proximity value, measured in meters from the beacon.
+* `rssi`	The received signal strength of the beacon, measured in decibels. The theoretical relationship between RSSI and distance is something like this: `RSSI[dbm] = −(10n log10(d) − A)` where d is the distance and A is the offset which is the measured RSSI 1 meter point away from the Bluetooth Low Energy device.
+* `prox`	The relative distance to the beacon where n indicates
 **	0 = the proximity of the beacon could not be determined.
 **	1 = the beacon is in the user’s immediate vicinity.
 **	2 = the beacon is relatively close to the user.
@@ -259,5 +259,5 @@ The device configuration can be imported and exported as JSON. The exported conf
 ```json
 {"_type":"steps","tst":1400455130,"steps":1234}
 ```
-*`steps`	the number of steps walked with the device in the last 24 hours
+* `steps`	the number of steps walked with the device in the last 24 hours
 
