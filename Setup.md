@@ -12,4 +12,5 @@ Install the OwnTracks app for iOS from the [Apple App Store](https://itunes.appl
 Install the OwnTracks app for iOS from the [Google Play Store](https://play.google.com/store/apps/details?id=st.alr.mqttitude) and follow the instructions at [[Android]] to configure it. 
 
 ### Setup the backend
-to be done
+
+(Will be documented when there is an official back-end)
