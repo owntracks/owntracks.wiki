@@ -1,5 +1,4 @@
 About
- * [[Concept]]
  * [[Terminology]]
  * [[Setup]]
  * [[API|JSON]]
