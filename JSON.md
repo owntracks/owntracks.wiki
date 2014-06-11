@@ -4,12 +4,13 @@ OwnTracks publishes its message payloads in [JSON](http://www.json.org) format. 
 | ----------------------------------------- | :----: | :-----: |
 | `location`                                |   Y    |   Y     |
 | `lwt`                                     |   Y    |   Y     |
-| `deviceToken`                             |   Y    |   N     |
 | `waypoint`                                |   Y    |   Y     |
 | `waypoints`                               |   Y    |   Y     |
 | `beacon`                                  |   Y    |   N     |
 | `cmd`                                     |   Y    |   Y     |
 | `steps`                                   |   Y    |   N     |
+| `configuration`                           |   Y    |   Y     |
+
 
 
 ### `_type=location`
@@ -40,13 +41,13 @@ This location object describes the location of the device that published it.
 * `event` is one of `"enter"` or `"leave"` and tells if the app is entering or leaving a geofence 
 * `rad` is the radius in meters around around the geo-fence when entering/leaving a geofence
 * `t` is the trigger for the publish (optional, IOS-only). x = 
-** "p" ping, issued randomly by background task 
-** "c" circular region enter/leave event 
-** "b" beacon region enter/leave event
-** "r" response to a "reportLocation" request
-** "u" manual publish requested by the user
-** "t" timer based publish in move move
-** "a" or missing `t` indicates automatic location update
+    * "p" ping, issued randomly by background task 
+    * "c" circular region enter/leave event 
+    * "b" beacon region enter/leave event
+    * "r" response to a "reportLocation" request
+    * "u" manual publish requested by the user
+    * "t" timer based publish in move move
+    * "a" or missing `t` indicates automatic location update
 
 ### `_type=lwt`
 
@@ -60,18 +61,6 @@ A _last will and testament_ is published automatically by the MQTT broker when i
 ```
 
 The timestamp is the Unix epoch time at which the app first connected (and *not* the time at which the LWT was published).
-
-### `_type=deviceToken`
-
-The iOS app sends out a `deviceToken` object at initial connection to the broker. This is a device-unique token which can be used to notify the app via Apple's notification system. Note that this is experimental only and currently cannot be used!
-
-```json
-{
-    "_type": "deviceToken", 
-    "dev": "<abcded29 3f745ea9 c5f431a1 19a1b25c 53c85415 5a0a87c1 409aa683 410c3c3b>", 
-    "tst": "1383818459"
-}
-```
 
 ### `_type=waypoint`
 
@@ -245,19 +234,31 @@ The device configuration can be imported and exported as JSON. The exported conf
 * `acc`	The accuracy of the proximity value, measured in meters from the beacon.
 * `rssi`	The received signal strength of the beacon, measured in decibels. The theoretical relationship between RSSI and distance is something like this: `RSSI[dbm] = −(10n log10(d) − A)` where d is the distance and A is the offset which is the measured RSSI 1 meter point away from the Bluetooth Low Energy device.
 * `prox`	The relative distance to the beacon where n indicates
-**	0 = the proximity of the beacon could not be determined.
-**	1 = the beacon is in the user’s immediate vicinity.
-**	2 = the beacon is relatively close to the user.
-**	3 = the beacon is far away."
+    * 0 = the proximity of the beacon could not be determined.
+    * 1 = the beacon is in the user’s immediate vicinity.
+    * 2 = the beacon is relatively close to the user.
+    * 3 = the beacon is far away."
 
 ### `_type=cmd`
 ```json
 {"_type":"cmd","action":"reportSteps"}
 ```
+* `action`      action to be performed by the device
+    * "reportSteps" reports steps walked on iPhone 5s devices. <br>
+      Versions > 7.2.1: You may add "from":<timestamp> and/or "to":<timestamp" 
+      to defaults to current time, from defaults to current date 00:00 am
+    * "reportLocation" triggers the publish of the current location
+    * "dump" triggers the publish of a configuration message
 
 ### `_type=steps`
 ```json
-{"_type":"steps","tst":1400455130,"steps":1234}
+{"_type":"steps","tst":1400455130,"steps":1234,"from":1400455130,"to":1400458000}
 ```
-* `steps`	the number of steps walked with the device in the last 24 hours
+* `tst`         timestamp of the request
+* `steps`	the number of steps walked with the device in the last 24 hours, 0 if devices does not 
+                support step counting <br>
+                Versions > 7.2.1: -1 if device does not support step counting or specified time period
+                is invalid
+* `from`        effective start of time period
+* `to`          effective end of time period
 
