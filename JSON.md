@@ -245,7 +245,7 @@ The device configuration can be imported and exported as JSON. The exported conf
 ```
 * `action`      action to be performed by the device
     * "reportSteps" reports steps walked on iPhone 5s devices. <br>
-      Versions > 7.2.1: You may add "from":<timestamp> and/or "to":<timestamp" 
+      You may add "from":<timestamp> and/or "to":<timestamp" 
       to defaults to current time, from defaults to current date 00:00 am
     * "reportLocation" triggers the publish of the current location
     * "dump" triggers the publish of a configuration message
@@ -255,9 +255,8 @@ The device configuration can be imported and exported as JSON. The exported conf
 {"_type":"steps","tst":1400455130,"steps":1234,"from":1400455130,"to":1400458000}
 ```
 * `tst`         timestamp of the request
-* `steps`	the number of steps walked with the device in the last 24 hours, 0 if devices does not 
-                support step counting <br>
-                Versions > 7.2.1: -1 if device does not support step counting or specified time period
+* `steps`	the number of steps walked with the device in the specfied time period or
+                -1 if device does not support step counting or specified time period
                 is invalid
 * `from`        effective start of time period
 * `to`          effective end of time period
