@@ -12,8 +12,6 @@ Features
  * [[Overview|Features]]
  * [[Friends]]
  * [[Waypoints]]
- * [[Settings]]
-
 
 Community
  * [Twitter](https://twitter.com/owntracks)
