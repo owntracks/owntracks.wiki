@@ -59,7 +59,7 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
     "_type": "location",
     "alt": "160.0",
     "batt": "E4.4V",
-    "crs": "0.0",
+    "cog": "0.0",
     "dist": "18903",
     "lat": "xx.xxxxxx",
     "lon": "y.yyyyyy",
@@ -71,7 +71,7 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
 
 * `alt` is altitude in meters
 * `batt` is the battery level of the builtin battery
-* `crs` is the course (heading) in degrees
+* `cog` is the course (heading) in degrees
 * `dist` is the distance travelled in meters since the last reboot
 * `vel` is the speed (velocity) in km/h
 * `t` is the trigger of the published message:
