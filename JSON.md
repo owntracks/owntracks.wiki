@@ -49,6 +49,37 @@ This location object describes the location of the device that published it.
     * "t" timer based publish in move move
     * "a" or missing `t` indicates automatic location update
 
+
+#### Greenwich
+
+The OwnTracks-edition of the Choral Greenwich device reports the following additional elements in a `_type=location` message:
+
+```json
+{
+    "_type": "location",
+    "alt": "160.0",
+    "batt": "E4.4V",
+    "crs": "0.0",
+    "dist": "18903",
+    "lat": "xx.xxxxxx",
+    "lon": "y.yyyyyy",
+    "vel": "0.12038",
+    "t": "t",
+    "tst": "1406803894"
+}
+```
+
+* `alt` is altitude in meters
+* `batt` is the battery level of the builtin battery
+* `crs` is the course (heading) in degrees
+* `dist` is the distance travelled in meters since the last reboot
+* `vel` is the speed (velocity) in km/h
+* `t` is the trigger of the published message:
+  - `m` for manually requested locations (e.g. by publishing to `/cmd`)
+  - `d` for locations published because of location change (`minDistance`)
+  - `t` (time) for location published because of time passed (`maxInterval`)
+
+
 ### `_type=lwt`
 
 A _last will and testament_ is published automatically by the MQTT broker when it looses contact with the app. This typically looks like this:
