@@ -58,7 +58,7 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
 {
     "_type": "location",
     "alt": "160.0",
-    "batt": "E4.4V",
+    "pow": "E",
     "cog": "0.0",
     "dist": "18903",
     "lat": "xx.xxxxxx",
@@ -70,7 +70,6 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
 ```
 
 * `alt` is altitude in meters
-* `batt` is the battery level of the builtin battery
 * `cog` is the course over ground (heading) in degrees
 * `dist` is the distance travelled in meters since the last reboot
 * `vel` is the speed (velocity) in km/h
@@ -78,6 +77,7 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
   - `m` for manually requested locations (e.g. by publishing to `/cmd`)
   - `d` for locations published because of location change (`minDistance`)
   - `t` (time) for location published because of time passed (`maxInterval`)
+* `pow` indicates whether the device is currently being powered by battery (`B`) or an external source (`E`).
 
 
 ### `_type=lwt`
