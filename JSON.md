@@ -76,6 +76,7 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
 * `t` is the trigger of the published message:
   - `m` for manually requested locations (e.g. by publishing to `/cmd`)
   - `d` for locations published because of location change (`minDistance`)
+  - `s` (speed) triggered by `minSpeed`
   - `t` (time) for location published because of time passed (`maxInterval`)
 * `pow` indicates whether the device is currently being powered by battery (`B`) or an external source (`E`).
 
