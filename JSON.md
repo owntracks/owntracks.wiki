@@ -74,6 +74,7 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
 * `dist` is the distance travelled in meters since the last reboot
 * `vel` is the speed (velocity) in km/h
 * `t` is the trigger of the published message:
+  - `f` first publish after reboot
   - `m` for manually requested locations (e.g. by publishing to `/cmd`)
   - `d` for locations published because of location change (`minDistance`)
   - `s` (speed) triggered by `minSpeed`
