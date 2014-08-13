@@ -78,7 +78,7 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
   - `m` for manually requested locations (e.g. by publishing to `/cmd`)
   - `t` (time) for location published because device is moving.
   - `T` (time) for location published because of time passed (`maxInterval`); device is stationary
-  - `p' When transitioning from _move_ to _stationary_ an additional publish is sent marked with trigger `p` (park)
+  - `k' When transitioning from _move_ to _stationary_ an additional publish is sent marked with trigger `k` (park)
 * `pow` indicates whether the device is currently being powered by battery (`B`) or an external source (`E`).
 
 
