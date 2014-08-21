@@ -58,9 +58,9 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
 {
     "_type": "location",
     "alt": "160.0",
-    "pow": "E",
     "cog": "0.0",
-    "dist": "18903",
+    "dist": "189",
+    "trip": "279122",
     "lat": "xx.xxxxxx",
     "lon": "y.yyyyyy",
     "vel": "0.12038",
@@ -69,18 +69,20 @@ The OwnTracks-edition of the Choral Greenwich device reports the following addit
 }
 ```
 
-* `alt` is altitude in meters
-* `cog` is the course over ground (heading) in degrees
-* `dist` is the distance travelled in meters since the last reboot
-* `vel` is the speed (velocity) in km/h
+* `alt` is altitude in meters. (_Optional_)
+* `batt` is the external battery voltage. (_Optional_)
+* `cog` is the course over ground (heading) in degrees. (_Optional_)
+* `dist` is the distance travelled in meters since the last location publish. (_Optional_)
+* `trip` is the distance travelled in meters since the last reboot. (_Optional_)
+* `vel` is the speed (velocity) in km/h. (_Optional_)
 * `t` is the trigger of the published message:
   - `f` first publish after reboot
   - `m` for manually requested locations (e.g. by publishing to `/cmd`)
   - `t` (time) for location published because device is moving.
   - `T` (time) for location published because of time passed (`maxInterval`); device is stationary
   - `k' When transitioning from _move_ to _stationary_ an additional publish is sent marked with trigger `k` (park)
-* `pow` indicates whether the device is currently being powered by battery (`B`) or an external source (`E`).
 
+(The device can be configured to produce or not produce fields marked as _optional_.)
 
 
 ### `_type=lwt`
