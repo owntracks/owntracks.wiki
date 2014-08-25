@@ -28,7 +28,8 @@ This location object describes the location of the device that published it.
     "desc"  : "sssss",		
     "event" : "sssss",		
     "rad"   : "nnn",		 
-    "t"     : "x"
+    "t"     : "x",
+    "tid"   : "YY"
 }
 ```
 
@@ -48,6 +49,7 @@ This location object describes the location of the device that published it.
     * "u" manual publish requested by the user
     * "t" timer based publish in move move
     * "a" or missing `t` indicates automatic location update
+* `tid` (currently iOS only) is a configurable tracker-ID which is used by the iOS auto-faces feature to display, say, initials of a user. If it isn't explicitly configured, it defaults to the last two characters of the device's publish topic. 
 
 
 #### Greenwich
