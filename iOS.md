@@ -123,7 +123,21 @@ Reverse geo-coding is done when displaying/editing location details by either
 
 No geo-coding is done automatically in the background to limit mobile data usage.
 
-### Friendly faces
+### Location indicators and friendly faces
+
+The locations of yourself, your friends and of the waypoints you set are displayed as little yellow circles. The color of the circumfence indicates
+* Orange: yourself
+* Blue: one of your waypoints
+* Green: one of your friends
+
+<img src="https://raw.github.com/wiki/owntracks/owntracks/assets/ios/iphone5-circles.png" width="200px" height="300px" />
+
+The inner area of the circle either shows a picture of yourself / your friend or the Tracker ID (tid) which is usually 2 digits and defaults to the last two characters of the publish topic.
+
+A red, yellow rimmed tachometer indicating the velocity (speed) at the reported location starts at at the 6 o'clock position and works clockwise. It uses a logarithmic scale to show slow speeds
+as good as high speeds. The 9 o'clock position indicates a speed of 30 km/h, the 12 o'clock posistion a speed of 100 km/h. 3 o'clock means 180 km/h.
+
+A small blue, yellow rimmed semicircle at the perimeter indicates the course over ground (direction of movement)  with the 12 o'clock position meaning North.
 
 If your iOS addressbook has an entry for, say, Jane Jolie, and Jane has an image associated with her addressbook entry, OwnTracks will show Jane's image on the map and on the [[Friends]] list, as soon as a location update for Jane is seen by the app.
 

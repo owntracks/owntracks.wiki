@@ -20,26 +20,31 @@ This location object describes the location of the device that published it.
 ```json
 {
     "_type" : "location",        
-    "lat"   : "x.xxxxxx",       
-    "lon"   : "y.yyyyyy",        
-    "tst"   : "1376715317",      
     "acc"   : "75",              
+    "alt"   : "13",
     "batt"  : "nnn",              
+    "cog"   : "270",
     "desc"  : "sssss",		
     "event" : "sssss",		
+    "lat"   : "x.xxxxxx",       
+    "lon"   : "y.yyyyyy",        
     "rad"   : "nnn",		 
     "t"     : "x",
-    "tid"   : "YY"
+    "tid"   : "YY",
+    "tst"   : "1376715317",      
+    "vacc"  : "10",
+    "vel"   : "54" 
 }
 ```
 
-* `lat` is latitude as decimal, represented as a string
-* `lon` is longitude as decimal, represented as a string
-* `tst` is a UNIX [epoch timestamp](http://en.wikipedia.org/wiki/Unix_time)
 * `acc` is accuracy of the reported location in meters without unit. 
+* `alt` is the altitude measured in meters above sea level (_Optional_)
 * `batt` is the device's battery level in percent
+* `cog` is the heading (course over ground) in degrees, 0 = North (_Optional_)
 * `desc` is the description of a [[waypoint|Waypoints]] 
 * `event` is one of `"enter"` or `"leave"` and tells if the app is entering or leaving a geofence 
+* `lat` is latitude as decimal, represented as a string
+* `lon` is longitude as decimal, represented as a string
 * `rad` is the radius in meters around around the geo-fence when entering/leaving a geofence
 * `t` is the trigger for the publish (optional, IOS-only). x = 
     * "p" ping, issued randomly by background task 
@@ -50,7 +55,11 @@ This location object describes the location of the device that published it.
     * "t" timer based publish in move move
     * "a" or missing `t` indicates automatic location update
 * `tid` (currently iOS only) is a configurable tracker-ID which is used by the iOS auto-faces feature to display, say, initials of a user. If it isn't explicitly configured, it defaults to the last two characters of the device's publish topic. 
+* `tst` is a UNIX [epoch timestamp](http://en.wikipedia.org/wiki/Unix_time)
+* `vacc` is the vertical accuracy of the reported altitude in meters (_Optional_)
+* `vel` is the velocity (speed) in km/h (_Optional_)
 
+(The IOS device can be configured to produce or not produce fields marked as _optional_ with the Extended Data setting.)
 
 #### Greenwich
 
@@ -168,6 +177,8 @@ The device configuration can be imported and exported as JSON. The exported conf
     "remoteCommandReportLocation" : "0",
     "remoteCommandDump" : "0",
     "cmd" : "0",
+    "allowRemoteLocation" : "0",
+    "extendedData" : "0",
     "remoteConfiguration" : "0",
     "waypoints" : [
                     { "_type" : "waypoint",
@@ -225,6 +236,8 @@ The device configuration can be imported and exported as JSON. The exported conf
 * `remoteCommandReportLocation`			Android only, respond to reportLocation remote command
 * `remoteCommandDump`				Android only, respond to dump remote command
 * `cmd`						IOS only, respond to remote commands
+* `allowRemoteLocation`				IOS only, respond to remote location request even if monitoring mode is set to manual
+* `extendedData`				IOS only, add altitude, vertical accuracy, velocity and course over ground to published data
 * `remoteConfiguration`				Android only, respond to remote configuration messages
 
 ### `_type=waypoints`
