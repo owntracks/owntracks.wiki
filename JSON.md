@@ -63,7 +63,7 @@ This location object describes the location of the device that published it.
 
 #### Greenwich
 
-The OwnTracks-edition of the Choral Greenwich device reports the following additional elements in a `_type=location` message:
+The OwnTracks-edition of the [Choral Greenwich](http://www.choral.it/greenwich&menu2=795) device reports the following additional elements in a `_type=location` message:
 
 ```json
 {
