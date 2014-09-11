@@ -1,14 +1,32 @@
-### Pedometer (step counting)
+The iPhone 5S has a built-in pedometer which we’ve leveraged into OwnTracks in
+one of the latest incarnations of the iOS app. The way this works is that the
+iPhone counts the steps you take, and OwnTracks can report these in a JSON
+payload upon request.
 
-OwnTracks on the iPhone 5S has support for the built-in pedometer, which can
-be queried by sending a specially formatted command to the device via MQTT.
+In order for the app to actually report the steps counted by the device, you
+send it a specially formatted command:
 
-We've had good experience publishing a QoS=2 message which will be picked up
-some time later by the phone, whereapon it then publishes the steps walked
-during that particular day. (See also [[API|JSON]].)
+```
+mosquitto_pub -q 2 -t owntracks/jpm/5s/cmd -m '{"_type":"cmd","action":"reportSteps"}'
+```
+
+Note how we’re using QoS=2 here: the message is published to the MQTT broker,
+and when the phone next wakes up, which happens every few hundred seconds, it
+will obtain the message, and publish a [[JSON|JSON]] payload with the counted steps back
+to your MQTT broker.
+
+```json
+{
+    "_type": "steps", 
+    "from": 1400455130, 
+    "steps": 1234, 
+    "to": 1400458000, 
+    "tst": 1400455130
+}
+```
 
 We use the following small program to issue the JSON needed to request the
-steps for the time-frame of this particular day (or the day before, etc.)
+steps for the 00:00 - 23:59 time-frame of this particular day (or the day before, etc.)
 
 ```python
 #!/usr/bin/env python
