@@ -5,7 +5,7 @@ be queried by sending a specially formatted command to the device via MQTT.
 
 We've had good experience publishing a QoS=2 message which will be picked up
 some time later by the phone, whereapon it then publishes the steps walked
-during that particular day. (See also [JSON](JSON.md).)
+during that particular day. (See also [[API|JSON]].)
 
 We use the following small program to issue the JSON needed to request the
 steps for the time-frame of this particular day (or the day before, etc.)

@@ -301,7 +301,7 @@ The device configuration can be imported and exported as JSON. The exported conf
     * "reportSteps" reports steps walked on iPhone 5s devices. <br>
       You may add "from":_timestamp_ and/or "to":_timestamp_" 
       which defaults to current time, from defaults to current date 00:00 am
-      (see [pedometer](Pedometer.md)).
+      (see [[pedometer|Pedometer]]).
     * "reportLocation" triggers the publish of the current location
     * "dump" triggers the publish of a configuration message
 
