@@ -21,9 +21,9 @@ This location object describes the location of the device that published it.
 {
     "_type" : "location",        
     "acc"   : "75",              
-    "alt"   : "13",
+    "alt"   : 13,
     "batt"  : "nnn",              
-    "cog"   : "270",
+    "cog"   : 270,
     "desc"  : "sssss",		
     "event" : "sssss",		
     "lat"   : "x.xxxxxx",       
@@ -32,8 +32,8 @@ This location object describes the location of the device that published it.
     "t"     : "x",
     "tid"   : "YY",
     "tst"   : "1376715317",      
-    "vacc"  : "10",
-    "vel"   : "54" 
+    "vacc"  : 10,
+    "vel"   : 54 
 }
 ```
 
@@ -68,13 +68,13 @@ The OwnTracks-edition of the [Choral Greenwich](http://www.choral.it/greenwich&m
 ```json
 {
     "_type": "location",
-    "alt": "160.0",
-    "cog": "0.0",
-    "dist": "189",
-    "trip": "279122",
+    "alt": 160,
+    "cog": 0,
+    "dist": 189,
+    "trip": 279122,
     "lat": "xx.xxxxxx",
     "lon": "y.yyyyyy",
-    "vel": "0.12038",
+    "vel": 12,
     "t": "t",
     "tst": "1406803894"
 }
