@@ -11,3 +11,5 @@ The OwnTracks app that runs on your personal [[iOS]] or [[Android]] smartphone. 
 ### Backend
 The [[OwnTracks backend|Backend]]. The Backend is not a broker! It needs a broker to connect to. See [[getting started|Getting-started]]. 
 
+### Community
+There is a new [forum](https://groups.google.com/forum/#!forum/owntracks) for discussion about OwnTracks and location awareness in general on Google Groups. Please feel free to bring any questions or convesation relating to OwnTracks, its uses, development, and location awareness to the group.
