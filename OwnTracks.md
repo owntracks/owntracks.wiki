@@ -1,0 +1,1 @@
+Can someone teach me or direct me to any documentation in setting up an Owntrack private broker on ThingBox?
