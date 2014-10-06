@@ -6,5 +6,5 @@ If you send a `reportSteps` command to the topic of an iOS device via MQTT, the 
 {"_type":"steps","tst":1400455130,"steps":1234,"from":1400455130,"to":1400458000}
 ```
 
-n.b.: Step counting is a hardware feature currently support by iPhone 5S only. Other devices will return -1 as the number of steps.
+n.b.: Step counting is a hardware feature currently supported by iPhone 5S, iPhone 6 & iPhone 6 plus only. Other devices will return -1 as the number of steps.
 
