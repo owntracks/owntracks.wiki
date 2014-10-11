@@ -138,6 +138,7 @@ The device configuration can be imported and exported as JSON. The exported conf
     "_type": "configuration",
     "deviceid": "phone",
     "clientid": "jane-phone",
+    "trackerId": "xx",
     "subTopic": "owntracks/#",
     "pubTopicBase": "owntracks/jane/phone",
     "host": "broker.my.net",
