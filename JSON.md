@@ -124,7 +124,8 @@ Waypoints denote a specific geographical location that you want to keep track of
     "lon"    : "y.yyyyyy",        
     "rad"    : "xxx",
     "tst"    : "nnnnn",
-    "shared" : "1" 
+    "shared" : "1",
+    "tid"    : "XX"
 }
 ```
 * `shared` location messages of shared waypoints contain a desc and event attribute. Not shared ones contain an event attribute only
