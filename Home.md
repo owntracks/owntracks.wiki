@@ -9,7 +9,7 @@ The [[MQTT broker|MQTTbroker]] is the service to which the app talks. You can se
 The OwnTracks app that runs on your personal [[iOS]] or [[Android]] smartphone. Its task is to report locations to your broker. 
 
 ### Backend
-The [[OwnTracks backend|Backend]]. The Backend is not a broker! It needs a broker to connect to. See [[getting started|Getting-started]]. 
+The [[OwnTracks backend|pista]]. The Backend is not a broker! It needs a broker to connect to. See [[getting started|Getting-started]]. 
 
 ### Community
 There is a new [forum](https://groups.google.com/forum/#!forum/owntracks) for discussion about OwnTracks and location awareness in general on Google Groups. Please feel free to bring any questions or convesation relating to OwnTracks, its uses, development, and location awareness to the group.
