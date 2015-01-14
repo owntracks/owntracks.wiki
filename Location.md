@@ -88,3 +88,32 @@ appended.
 
 If the device is within a monitored beacon region, the the beacon indicator
 is shown in red, otherwise blue meaning device is not in any iBeacon region.
+
+There are 2 kinds of locations:
+a) an `automatic location` created when iOS detects a change of location
+b) a `manual location` created by the user
+
+A `manual location` with a non-zero length remark (description) is a `waypoint`.
+
+If a `waypoint` is `shared`, its attributes are published when created or changed.
+
+If a `waypoint` specifies a radius, a `circular region` is monitored for `enter/leave events`.
+
+If a `waypoint` is not a `circular region` and the `waypoint`'s description contains a valid `iBeacon` specification, a `beacon region` is monitored for `enter/leave events`.
+
+If an `enter/leave event` occurs an event message is published with the `type` attribute set to `c`or `b`for (`circular region`or `beacon region`). The message contains an `event`attribute specifying either `enter`or `leave`.
+
+If the `waypoint`is `shared`, the description of the `waypoint`is added to the published `event`message.
+
+Automatic | Description | iBeacon | Radius | Shared | Event Message | /w Description | Waypoint Message | 
+---|---|---|---|---|---|---|---|---|
+Y | n/a |  n/a |  n/a |  n/a | N | N | N |
+N | N   | n/a |   n/a |  n/a | N | N | N |
+N | Y | N | N | N | N | N | N |
+N | Y | N | N | Y | N | N | Y |
+N | Y | N | Y | N | `c` | N | N |
+N | Y | N | Y | Y | `c` | Y | Y |
+N | Y | Y | N | N | `b` | N | N |
+N | Y | Y | N | Y | `b` | Y | Y |
+N | Y | Y | Y | N | `c` | N | N |
+N | Y | Y | Y | Y | `c` | Y | Y |
