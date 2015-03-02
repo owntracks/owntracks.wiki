@@ -34,6 +34,8 @@ OwnTracks. The defaults are 100m and 300 seconds (5 minutes).
 The payoff is higher battery usage as high as in navigation or tracker app.
 So it is recommend to use MOVE mode while charging or during moves only - hence the name.
 
+Please note, MOVE mode is active when the app is active (a.k.a in foreground).
+
 #### SIGNIFICANT LOCATION CHANGE mode
 
 iOS defines a SIGNIFICANT LOCATION CHANGE as travelling a distance of at least
