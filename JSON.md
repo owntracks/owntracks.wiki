@@ -72,11 +72,11 @@ The OwnTracks-edition of the [Choral Greenwich](http://www.choral.it/greenwich&m
     "cog": 0,
     "dist": 189,
     "trip": 279122,
-    "lat": "xx.xxxxxx",
-    "lon": "y.yyyyyy",
+    "lat": xx.xxxxxx,
+    "lon": y.yyyyyy,
     "vel": 12,
     "t": "t",
-    "tst": "1406803894"
+    "tst": 1406803894
 }
 ```
 
@@ -106,7 +106,7 @@ A _last will and testament_ is published automatically by the MQTT broker when i
 ```json
 {
     "_type":"lwt",
-    "tst":"1380738247"
+    "tst": 1380738247
 }
 ```
 
@@ -120,11 +120,11 @@ Waypoints denote a specific geographical location that you want to keep track of
 {
     "_type"  : "waypoint",
     "desc"   : "Free text entered on device",
-    "lat"    : "x.xxxxxx",       
-    "lon"    : "y.yyyyyy",        
-    "rad"    : "xxx",
-    "tst"    : "nnnnn",
-    "shared" : "1",
+    "lat"    : x.xxxxxx,       
+    "lon"    : y.yyyyyy,        
+    "rad"    : xxx,
+    "tst"    : nnnnn,
+    "shared" : true,
     "tid"    : "XX"
 }
 ```
