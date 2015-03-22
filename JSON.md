@@ -15,23 +15,23 @@ OwnTracks publishes its message payloads in [JSON](http://www.json.org) format. 
 
 ### `_type=location`
 
-This location object describes the location of the device that published it.
+This location object describes the location of the device that published it. Heads up: as from Android version 0.5.11 and from iOS version 8.0 numeric types are real numeric and no longer strings.
 
 ```json
 {
     "_type" : "location",        
-    "acc"   : "75",              
+    "acc"   : 75,              
     "alt"   : 13,
-    "batt"  : "nnn",              
+    "batt"  : nnn,              
     "cog"   : 270,
     "desc"  : "sssss",		
     "event" : "sssss",		
-    "lat"   : "x.xxxxxx",       
-    "lon"   : "y.yyyyyy",        
-    "rad"   : "nnn",		 
+    "lat"   : x.xxxxxx,       
+    "lon"   : y.yyyyyy,        
+    "rad"   : nnn",		 
     "t"     : "x",
     "tid"   : "YY",
-    "tst"   : "1376715317",      
+    "tst"   : 1376715317,      
     "vacc"  : 10,
     "vel"   : 54 
 }
