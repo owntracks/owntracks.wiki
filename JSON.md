@@ -28,7 +28,7 @@ This location object describes the location of the device that published it. Hea
     "event" : "sssss",		
     "lat"   : x.xxxxxx,       
     "lon"   : y.yyyyyy,        
-    "rad"   : nnn",		 
+    "rad"   : nnn,		 
     "t"     : "x",
     "tid"   : "YY",
     "tst"   : 1376715317,      
