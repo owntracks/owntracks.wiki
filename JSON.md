@@ -46,7 +46,7 @@ This location object describes the location of the device that published it. **H
 * `lat` is latitude as decimal, represented as a string
 * `lon` is longitude as decimal, represented as a string
 * `rad` is the radius in meters around around the geo-fence when entering/leaving a geofence
-* `t` is the trigger for the publish (optional, IOS-only). x = 
+* `t` is the trigger for the publish x = 
     * "p" ping, issued randomly by background task 
     * "c" circular region enter/leave event 
     * "b" beacon region enter/leave event
@@ -54,7 +54,7 @@ This location object describes the location of the device that published it. **H
     * "u" manual publish requested by the user
     * "t" timer based publish in move move
     * "a" or missing `t` indicates automatic location update
-* `tid` (currently iOS only) is a configurable tracker-ID which is used by the iOS auto-faces feature to display, say, initials of a user. If it isn't explicitly configured, it defaults to the last two characters of the device's publish topic. 
+* `tid` is a configurable tracker-ID which is used by the iOS auto-faces feature to display, say, initials of a user. If it isn't explicitly configured, it defaults to the last two characters of the device's publish topic. 
 * `tst` is a UNIX [epoch timestamp](http://en.wikipedia.org/wiki/Unix_time) of the event as it occurs which may be different from the time it is published.
 * `vacc` is the vertical accuracy of the reported altitude in meters (_Optional_)
 * `vel` is the velocity (speed) in km/h (_Optional_)
@@ -215,7 +215,6 @@ The device configuration can be imported and exported as JSON. The exported conf
 * `monitoring`					IOS only, set in UI
 * `ranging`					IOS only, set in UI
 * `positions`					IOS only, number of positions to keep and display
-* `connectionAdvancedMode`			Android only
 * `autostartOnBoot`				Android only
 * `pubIncludeBattery`				Android only, in IOS alway on
 * `sub`						Android only, subscription enabled for contacts, in IOS always subscribed
