@@ -8,7 +8,7 @@
 
 * transition message published to `../event`: `{"_type":"transition", "lat":xx.xxxx, "lon":xx.xxxx, "tst":xxxxxxx, "rad":xxx, "desc":"Home", "event":"enter"}`
 
-Binarybucks: Would it be helpful to have the tst of the timestamp that triggered the transition so we can cross reference the event to the timestamp in the backend?
+Binarybucks: Would it be helpful to have the tst of the timestamp that triggered the transition so we can cross reference the event to the timestamp in the backend? If so, we could strip lat, lon, rad.  
 
 ## Missing
 
