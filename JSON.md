@@ -299,3 +299,22 @@ The device configuration can be imported and exported as JSON. The exported conf
 * `from`        effective start of time period
 * `to`          effective end of time period
 
+
+### `_type=transition`
+
+As from XXXXX:
+A transition into or out of a previously configured waypoint is effected by publishing a _transition_ to the `../event` subtopic. In addition to the coordinates where the event fired (`lat`, `lon`, and `acc` of these), the message contains the timestamp of the waypoint creation (`wtst`) as well as the `event` (which can be either `enter` or `leave`) and, in the case of a shared waypoint, it's description in `desc`.
+
+```json
+{
+  "_type": "transition",
+  "wtst": 1425042603,           // time of waypoint creation
+  "lat": 12.34,                 // transition coordinates i.e. "here"
+  "lon": 44.5,
+  "tst": 1427634603,            // timestamp of transition (e.g. "now")
+  "acc": 130,                   // accuracy of lat, lon
+  "tid": "JP",
+  "event": "enter",
+  "desc": "my Indian restaurant"
+}
+```
