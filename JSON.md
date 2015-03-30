@@ -5,12 +5,31 @@ OwnTracks publishes its message payloads in [JSON](http://www.json.org) format. 
 | `location`                                |   Y    |   Y     |
 | `lwt`                                     |   Y    |   Y     |
 | `waypoint`                                |   Y    |   Y     |
-| `waypoints`                               |   Y    |   Y     |
 | `beacon`                                  |   Y    |   N     |
 | `cmd`                                     |   Y    |   Y     |
 | `steps`                                   |   Y    |   N     |
 | `configuration`                           |   Y    |   Y     |
 
+
+### Topics
+
+Apps publish to:
+
+- `owntracks/user/device` with `_type=location` for location updates, and with `_type=lwt`
+- `owntracks/user/device/cmd` with `_type=cmd`      for remote commands
+- `owntracks/user/device/event` with `_type=transition` for enter/leave events
+
+
+
+Apps subscribe to:
+
+- `owntracks/user/device/cmd` if remote commands are enabled
+- `owntracks/+/+` for seeing other user's locations, depending on broker ACL
+- `owntracks/+/+/event` (singular) for transition messages (`enter`/`leave`)
+- `owntracks/+/+/waypoint`  (singular) for Waypoint definitions/modifications
+- `owntracks/+/+/step`  (singular) for step query (iOS)
+- `owntracks/+/+/beacon` (singular) for beacon ranging (iOS)
+- `owntracks/+/+/dump`         (singular) for config dumps (iOS)
 
 
 ### `_type=location`
