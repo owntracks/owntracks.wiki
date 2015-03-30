@@ -27,8 +27,12 @@ Apps subscribe to:
 - `owntracks/+/+` for seeing other user's locations, depending on broker ACL
 - `owntracks/+/+/event` (singular) for transition messages (`enter`/`leave`)
 - `owntracks/+/+/waypoint`  (singular) for Waypoint definitions/modifications
-- `owntracks/+/+/beacon` (singular) for beacon ranging (iOS)
-- `owntracks/+/+/dump`         (singular) for config dumps (iOS)
+
+In addition, the iOS app publishes to:
+
+- `owntracks/+/+/step` to report step counter
+- `owntracks/+/+/beacon` for beacon ranging
+- `owntracks/+/+/dump` for config dumps
 
 
 ### `_type=location`
