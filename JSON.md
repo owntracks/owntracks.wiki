@@ -254,27 +254,6 @@ The device configuration can be imported and exported as JSON. The exported conf
 * `extendedData`				IOS only, add altitude, vertical accuracy, velocity and course over ground to published data
 * `remoteConfiguration`				Android only, respond to remote configuration messages
 
-### `_type=waypoints`
-```json
-{
-    "_type": "waypoints",
-    "waypoints" : [
-                    { "_type" : "waypoint",
-                      "tst": nnnnnnnnnn,
-                      "lat": nn.nnn,
-                      "lon": nn.nnn,
-                      "rad": nnn,
-                      "shared": true,
-                      "desc" : "blabla",
-                      "transition": true
-                    }
-                  ]
-}
-```
-
-* `tst` timestamp, is unique key for storage
-* `shared` Android only, in IOS always shared
-* `transition` Android only, transitions: 1 = enter, 2 = leave, 3 = enter & leave, in IOS always enter & leave
 
 ### `_type=beacon`
 ```json
