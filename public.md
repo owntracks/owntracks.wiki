@@ -6,6 +6,7 @@ When apps launch the first time (i.e. they have never been configured) preconfig
 * port: 8883
 * TLS: true
 * basetopic: `public/`
+* retain: false
 
 At any time, user can opt-out from _public_ mode and configure as we've been allowing all the time.
 
