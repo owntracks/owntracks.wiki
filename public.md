@@ -7,6 +7,7 @@ When apps launch the first time (i.e. they have never been configured) preconfig
 * TLS: true
 * prefix: `public/`
 * retain: false
+* cleanSession: true
 
 At any time, user can opt-out from _public_ mode and configure as we've been allowing all the time.
 
