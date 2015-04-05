@@ -5,6 +5,7 @@ OwnTracks publishes its message payloads in [JSON](http://www.json.org) format. 
 | `location`                                |   Y    |   Y     |
 | `lwt`                                     |   Y    |   Y     |
 | `waypoint`                                |   Y    |   Y     |
+| `transition`                              |   Y    |   Y     |
 | `beacon`                                  |   Y    |   N     |
 | `cmd`                                     |   Y    |   Y     |
 | `steps`                                   |   Y    |   N     |
