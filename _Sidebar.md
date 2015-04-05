@@ -14,7 +14,7 @@ Features
  * [[Waypoints]]
 
 Community
- * [Twitter](https://twitter.com/owntracks)
- * [Google+](https://plus.google.com/u/0/communities/102489112826520993343)
+ * [Forum](https://community.owntracks.org)
  * [Blog](http://blog.owntracks.org)
+ * [Twitter](https://twitter.com/owntracks)
  * [[Issues/Support|Support]]
