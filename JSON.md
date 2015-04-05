@@ -30,9 +30,9 @@ Apps subscribe to:
 
 In addition, the iOS app publishes to:
 
-- `owntracks/+/+/step` to report step counter
-- `owntracks/+/+/beacon` for beacon ranging
-- `owntracks/+/+/dump` for config dumps
+- `owntracks/user/device/step` to report step counter
+- `owntracks/user/device/beacon` for beacon ranging
+- `owntracks/user/device/dump` for config dumps
 
 
 ### `_type=location`
