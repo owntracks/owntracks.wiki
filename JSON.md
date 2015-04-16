@@ -160,6 +160,7 @@ The device configuration can be imported and exported as JSON. The exported conf
 ```json
 {
     "_type": "configuration",
+    "mode": 0,
     "deviceid": "phone",
     "clientid": "jane-phone",
     "trackerId": "xx",
@@ -219,20 +220,21 @@ The device configuration can be imported and exported as JSON. The exported conf
 }
 ```
 
-* `subTopic`					was `subscription` in IOS pre 6.2
-* `pubTopicBase`				was `topic` in IOS pre 6.2
-* `username`					was `user` in IOS pre 6.2
-* `password`					was `pass` in IOS pre 6.2
-* `willTopic`					was `willtopic` in IOS pre 6.2
-* `subQos`					was `subscriptionqos` in IOS pre 6.2
-* `pubQos`					was `qos` in IOS pre 6.2
-* `willQos`					was `willqos` in IOS pre 6.2
-* `pubRetain`					was `retain` in IOS pre 6.2
+* `mode`					0 == Own mode, 1 == Hosted mode (for registered users), 2 = Public mode	
+* `subTopic`
+* `pubTopicBase`
+* `username`
+* `password`
+* `willTopic`
+* `subQos`
+* `pubQos`
+* `willQos`
+* `pubRetain`
 * `tlsCrtPath`					not in IOS
-* `cleanSession`				`clean` in IOS pre 6.2
-* `willRetain`					was `willretain` in IOS pre 6.2
-* `locatorDisplacement`				was `mindist` in IOS pre 6.2
-* `locatorInterval`				was `mintime` in IOS pre 6.2
+* `cleanSession`
+* `willRetain`
+* `locatorDisplacement`	
+* `locatorInterval`
 * `locatorAccuracyBackground`			0 == high power, 1 == balanced power, 2 == low power, 3 == no power
 * `locatorAccuracyForeground`			0 == high power, 1 == balanced power, 2 == low power, 3 == no power
 * `monitoring`					IOS only, set in UI
@@ -242,7 +244,7 @@ The device configuration can be imported and exported as JSON. The exported conf
 * `pubIncludeBattery`				Android only, in IOS alway on
 * `sub`						Android only, subscription enabled for contacts, in IOS always subscribed
 * `pub`						Android only, auto publish, in IOS controlled by `monitoring`
-* `updateAddressBook`				was `ab` in IOS pre 6.2
+* `updateAddressBook`
 * `notification`				Android only, show notifications
 * `notificationLocation`			Android only, show last reported location in notification, off in IOS
 * `notificationGeocoder`			Android only, resolve location in notification to address, in IOS only resolved when in show details
