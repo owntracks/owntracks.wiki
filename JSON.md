@@ -216,7 +216,10 @@ The device configuration can be imported and exported as JSON. The exported conf
                       "desc" : "blabla",
                       "transition": true,
                     } 
-                  ]
+                  ],
+    "user" : "HostedModeUser",
+    "device" : "HostedModeDevice",
+    "token" : "HostedModeToken"
 }
 ```
 
@@ -225,6 +228,10 @@ The device configuration can be imported and exported as JSON. The exported conf
 * `pubTopicBase`
 * `username`
 * `password`
+* `deviceID`
+* `user`					used in Hosted Mode only
+* `device`					used in Hosted Mode only
+* `token`					used in Hosted Mode only
 * `willTopic`
 * `subQos`
 * `pubQos`
