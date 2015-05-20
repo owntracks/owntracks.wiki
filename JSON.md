@@ -161,9 +161,9 @@ The device configuration can be imported and exported as JSON. The exported conf
 {
     "_type": "configuration",
     "mode": 0,
-    "deviceid": "phone",
-    "clientid": "jane-phone",
-    "trackerId": "xx",
+    "deviceId": "phone",
+    "clientId": "jane-phone",
+    "tid": "xx",
     "subTopic": "owntracks/#",
     "pubTopicBase": "owntracks/jane/phone",
     "host": "broker.my.net",
@@ -216,10 +216,7 @@ The device configuration can be imported and exported as JSON. The exported conf
                       "desc" : "blabla",
                       "transition": true,
                     } 
-                  ],
-    "user" : "HostedModeUser",
-    "device" : "HostedModeDevice",
-    "token" : "HostedModeToken"
+                  ]
 }
 ```
 
@@ -228,10 +225,8 @@ The device configuration can be imported and exported as JSON. The exported conf
 * `pubTopicBase`
 * `username`
 * `password`
-* `deviceID`
-* `user`					used in Hosted Mode only
-* `device`					used in Hosted Mode only
-* `token`					used in Hosted Mode only
+* `deviceId`
+* `tid`						 is a configurable tracker-ID which is used by the iOS auto-faces feature to display, say, initials of a user. If it isn't explicitly configured, it defaults to the last two characters of the device's publish topic. 
 * `willTopic`
 * `subQos`
 * `pubQos`
