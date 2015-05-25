@@ -324,3 +324,5 @@ A transition into or out of a previously configured waypoint is effected by publ
   "desc": "my Indian restaurant"
 }
 ```
+
+A transition event published as a result of a Beacon movement will have a `"t" : "b"` associated with it.
