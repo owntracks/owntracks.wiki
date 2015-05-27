@@ -7,6 +7,4 @@ Documentation
 
 Community
  * [Forum](https://community.owntracks.org)
- * [Blog](http://blog.owntracks.org)
  * [Twitter](https://twitter.com/owntracks)
- * [[Issues/Support|Support]]
