@@ -1,5 +1,8 @@
 OwnTracks publishes its message payloads in [JSON](http://www.json.org) format. The different payload types are identified by a `_type` element. Depending on the app platform, different payload types are supported. 
 
+**Note**: the authoritative documentation is [here](http://owntracks.org/booklet/tech/json/).
+
+
 | `_type`                                   |  iOS   | Android |
 | ----------------------------------------- | :----: | :-----: |
 | `location`                                |   Y    |   Y     |
