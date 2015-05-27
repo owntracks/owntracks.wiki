@@ -1,17 +1,9 @@
 About
- * [[Terminology]]
- * [[Setup]]
  * [[API|JSON]]
 
-Apps
- * [[iOS]]
- * [[Android]]
- * [[Backend]]
+Documentation
 
-Features
- * [[Overview|Features]]
- * [[Friends]]
- * [[Waypoints]]
+ * [Booklet](http://owntracks.org/booklet)
 
 Community
  * [Forum](https://community.owntracks.org)
