@@ -2,5 +2,3 @@ OwnTracks (formerly _MQTTitude_) allows you to keep track of your own location. 
 
 The documentation has moved to [the booklet](http://owntracks.org/booklet/).
 
-### Community
-There is a new [forum](https://groups.google.com/forum/#!forum/owntracks) for discussion about OwnTracks and location awareness in general on Google Groups. Please feel free to bring any questions or convesation relating to OwnTracks, its uses, development, and location awareness to the group.
